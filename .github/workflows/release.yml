@@ -7,6 +7,7 @@ on:
     paths:
       - "src/**"
       - "pom.xml"
+      - "scripts/**"
       - ".github/workflows/release.yml"
   workflow_dispatch:
 
@@ -29,7 +30,14 @@ jobs:
           cache: maven
 
       - name: Build
-        run: mvn -B package
+        run: mvn -B clean package
+
+      - name: Jary Paper i Folia
+        run: |
+          VERSION=$(mvn -B -q help:evaluate -Dexpression=project.version -DforceStdout)
+          mkdir -p dist
+          cp "target/PerfectFishing-$VERSION.jar" "dist/PerfectFishing-$VERSION.jar"
+          bash scripts/folia-jar.sh "dist/PerfectFishing-$VERSION.jar" "dist/PerfectFishing-$VERSION-folia.jar"
 
       - name: Release
         uses: softprops/action-gh-release@v2
@@ -38,4 +46,14 @@ jobs:
           name: PerfectFishing auto-${{ github.run_number }}
           body: |
             Automatic release for commit ${{ github.sha }}.
-          files: target/PerfectFishing-*.jar
+          files: dist/PerfectFishing-*[0-9].jar
+
+      - name: Release (Folia)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: auto-${{ github.run_number }}-folia
+          name: PerfectFishing auto-${{ github.run_number }} (Folia)
+          make_latest: false
+          body: |
+            Jar dla Folii/CanvasMC (folia-supported: true) z commita ${{ github.sha }}.
+          files: dist/PerfectFishing-*-folia.jar
