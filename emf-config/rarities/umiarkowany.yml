@@ -1,0 +1,156 @@
+# Wygenerowane z LiteFish: configs/categories/water/Temperate.yml (Klimat Umiarkowany)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: umiarkowany
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#5ED63A>{name}
+item:
+  material: grass_block
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - BEACH
+  - BIRCH_FOREST
+  - CHERRY_GROVE
+  - DARK_FOREST
+  - FLOWER_FOREST
+  - FOREST
+  - GROVE
+  - OLD_GROWTH_BIRCH_FOREST
+  - PLAINS
+  - RIVER
+  - SUNFLOWER_PLAINS
+fish:
+  lesny_losos:
+    displayname: Leśny Łosoś
+    item:
+      material: salmon
+    weight: 11.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.45
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>0.45$ <gray>za 1 kg'
+  omszaly_dorsz:
+    displayname: Omszały Dorsz
+    item:
+      material: cod
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 3.0
+    worth-multiplier: 0.36
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>0.36$ <gray>za 1 kg'
+  szmaragdowa_gupika:
+    displayname: Szmaragdowa Gupika
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 0.59
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>0.59$ <gray>za 1 kg'
+  lisciasta_rozdymka:
+    displayname: Liściasta Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 0.72
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>0.72$ <gray>za 1 kg'
+  zorzowy_pstrag:
+    displayname: Zorzowy Pstrąg
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.62
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>0.62$ <gray>za 1 kg'
+  lakowy_szczupak:
+    displayname: Łąkowy Szczupak
+    item:
+      material: cod
+    weight: 8.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.55
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>0.55$ <gray>za 1 kg'
+  wietrzna_gupika:
+    displayname: Wietrzna Gupika
+    item:
+      material: tropical_fish
+    weight: 13.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 0.41
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>0.41$ <gray>za 1 kg'
+  rosista_rozdymka:
+    displayname: Rosista Rozdymka
+    item:
+      material: pufferfish
+    weight: 22.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.32
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>0.32$ <gray>za 1 kg'
+  cichy_strumieniowiec:
+    displayname: Cichy Strumieniowiec
+    item:
+      material: salmon
+    weight: 9.0
+    size:
+      minSize: 1.0
+      maxSize: 3.0
+    worth-multiplier: 0.5
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>0.5$ <gray>za 1 kg'
+  spokojny_okon:
+    displayname: Spokojny Okoń
+    item:
+      material: cod
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 0.62
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>0.62$ <gray>za 1 kg'

@@ -1,0 +1,51 @@
+# Lup z lowienia w lawie (LiteFish configs/categories/lava). Wklejone do config.yml PerfectFishing: lava-fishing.loot
+loot:
+- name: <white>Pospolita
+  chance: 80.0
+  items:
+  - id: GOLD_NUGGET_1
+    material: GOLD_NUGGET
+    amount: 1-14
+    health: 1
+    exp: 0.0
+  - id: QUARTZ_1
+    material: QUARTZ
+    amount: '1'
+    health: 1
+    exp: 0.0
+  - id: RAW_GOLD_1
+    material: RAW_GOLD
+    amount: '1'
+    health: 1
+    exp: 0.0
+- name: <#FF8000>Legendarna
+  chance: 15.0
+  items:
+  - id: NETHERITE_INGOT_1
+    material: NETHERITE_INGOT
+    amount: '1'
+    health: 1
+    exp: 0.0
+  - id: NETHERITE_SCRAP_1
+    material: NETHERITE_SCRAP
+    amount: 1-5
+    health: 1
+    exp: 0.0
+  - id: NETHERITE_UPGRADE_SMITHING_TEMPLATE_1
+    material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+    amount: '1'
+    health: 1
+    exp: 0.0
+- name: <#E600FF>Mityczna
+  chance: 5.0
+  items:
+  - id: WITHER_SKELETON_SKULL_1
+    material: WITHER_SKELETON_SKULL
+    amount: '1'
+    health: 1
+    exp: 0.0
+  - id: NETHER_STAR_1
+    material: NETHER_STAR
+    amount: '1'
+    health: 1
+    exp: 0.0

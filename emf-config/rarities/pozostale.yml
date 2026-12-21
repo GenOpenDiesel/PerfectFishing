@@ -1,0 +1,46 @@
+# Biomy, ktorych LiteFish nie mial w zadnej kategorii (tam bylo zwykle lowienie vanilla).
+# Zwykle przedmioty (raw-material), bez danych EMF - jak vanilla.
+id: pozostale
+disabled: false
+displayname: <gray>Zwykła
+format: <white>{name}
+item:
+  material: cod
+weight: 100
+journal: false
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+requirements:
+  biome:
+  - BASALT_DELTAS
+  - CRIMSON_FOREST
+  - END_BARRENS
+  - END_HIGHLANDS
+  - END_MIDLANDS
+  - NETHER_WASTES
+  - PALE_GARDEN
+  - SMALL_END_ISLANDS
+  - SOUL_SAND_VALLEY
+  - THE_END
+  - THE_VOID
+  - WARPED_FOREST
+fish:
+  cod:
+    item:
+      raw-material: cod
+    weight: 60.0
+  cooked_salmon:
+    item:
+      raw-material: cooked_salmon
+    weight: 25.0
+  tropical_fish:
+    item:
+      raw-material: tropical_fish
+    weight: 2.0
+  pufferfish:
+    item:
+      raw-material: pufferfish
+    weight: 13.0

@@ -1,6 +1,6 @@
 name: PerfectFishing
 author: genallthebest
-version: 1.2.0
+version: 1.3.0
 main: pl.bfscode.perfectfishing.PerfectFishingPlugin
 api-version: '1.20'
 softdepend:
@@ -9,10 +9,15 @@ softdepend:
 commands:
   perfectfishing:
     description: PerfectFishing admin command
-    usage: /perfectfishing reload
+    usage: /perfectfishing reload|konwertuj|import-litefish
     aliases:
       - pfishing
       - pfish
+  lfish:
+    description: Wedkarstwo (jak LiteFish) - sprzedaz, katalog, topka, poziom
+    usage: /lfish sell|catalog|top|poziom
+    aliases:
+      - fish
 permissions:
   perfectfishing.admin:
     default: op

@@ -1,0 +1,377 @@
+# Ryby ze starej konfiguracji LiteFish (id 1744*/1745*), ktore gracze jeszcze maja.
+# Nie da sie ich zlowic (requirements.disabled), ale konwersja je tworzy i mozna je sprzedac.
+id: archiwalne
+disabled: false
+displayname: <#9E9E9E>Archiwalna
+format: '{name}'
+item:
+  material: cod
+weight: 1
+journal: false
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  disabled: true
+fish:
+  zlota_rybka:
+    displayname: <#4F99EC>Złota Rybka
+    item:
+      material: cod
+    worth-multiplier: 10.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>10$ <gray>za 1 kg'
+  blazenek:
+    displayname: <#4F99EC>Błazenek
+    item:
+      material: tropical_fish
+    worth-multiplier: 10.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>10$ <gray>za 1 kg'
+  widmo:
+    displayname: <#4F99EC>Widmo
+    item:
+      material: salmon
+    worth-multiplier: 10.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>10$ <gray>za 1 kg'
+  morze_w_szklance:
+    displayname: <#4F99EC>Morze w Szklance
+    item:
+      material: pufferfish
+    worth-multiplier: 35.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>35$ <gray>za 1 kg'
+  morska_lodka:
+    displayname: <#4F99EC>Morska Łódka
+    item:
+      material: cod
+    worth-multiplier: 20.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>20$ <gray>za 1 kg'
+  blazenek_morski:
+    displayname: <#4F99EC>Błazenek Morski
+    item:
+      material: tropical_fish
+    worth-multiplier: 15.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>15$ <gray>za 1 kg'
+  zielona_zaba_rybna:
+    displayname: <#4F99EC>Zielona Żaba Rybna
+    item:
+      material: salmon
+    worth-multiplier: 15.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>15$ <gray>za 1 kg'
+  karas:
+    displayname: <#4F99EC>Karaś
+    item:
+      material: cod
+    worth-multiplier: 5.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>5$ <gray>za 1 kg'
+  morska_perla:
+    displayname: <#4F99EC>Morska Perła
+    item:
+      material: pufferfish
+    worth-multiplier: 80.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>80$ <gray>za 1 kg'
+  karas_zlocisty:
+    displayname: <#4F99EC>Karaś Złocisty
+    item:
+      material: salmon
+    worth-multiplier: 25.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>25$ <gray>za 1 kg'
+  zielona_rybka_zmierzchu:
+    displayname: <#4F99EC>Zielona Rybka Zmierzchu
+    item:
+      material: tropical_fish
+    worth-multiplier: 30.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>30$ <gray>za 1 kg'
+  troc_potokowa:
+    displayname: <#4F99EC>Troć Potokowa
+    item:
+      material: pufferfish
+    worth-multiplier: 25.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>25$ <gray>za 1 kg'
+  wielki_blazenek:
+    displayname: <#4F99EC>Wielki Błazenek
+    item:
+      material: tropical_fish
+    worth-multiplier: 25.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>25$ <gray>za 1 kg'
+  pstrag_jaskiniowy:
+    displayname: <#4F99EC>Pstrąg Jaskiniowy
+    item:
+      material: salmon
+    worth-multiplier: 30.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>30$ <gray>za 1 kg'
+  zlocisty_troc:
+    displayname: <#4F99EC>Złocisty Troć
+    item:
+      material: pufferfish
+    worth-multiplier: 50.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>50$ <gray>za 1 kg'
+  pstrag_potokowy:
+    displayname: <#4F99EC>Pstrąg Potokowy
+    item:
+      material: salmon
+    worth-multiplier: 30.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>30$ <gray>za 1 kg'
+  czerwony_troc:
+    displayname: <#4F99EC>Czerwony Troć
+    item:
+      material: pufferfish
+    worth-multiplier: 45.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>45$ <gray>za 1 kg'
+  lodowa_troc:
+    displayname: <#4F99EC>Lodowa Troć
+    item:
+      material: pufferfish
+    worth-multiplier: 50.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>50$ <gray>za 1 kg'
+  czarna_troc:
+    displayname: <#1E90FF>Czarna Troć
+    item:
+      material: pufferfish
+    worth-multiplier: 45.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>45$ <gray>za 1 kg'
+  perlowa_morska_roza:
+    displayname: <#1E90FF>Perłowa Morska Róża
+    item:
+      material: tropical_fish
+    worth-multiplier: 70.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>70$ <gray>za 1 kg'
+  szmaragdowa_troc:
+    displayname: <#1E90FF>Szmaragdowa Troć
+    item:
+      material: pufferfish
+    worth-multiplier: 60.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>60$ <gray>za 1 kg'
+  mandarynkowy_karp:
+    displayname: <#1E90FF>Mandarynkowy Karp
+    item:
+      material: tropical_fish
+    worth-multiplier: 20.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>20$ <gray>za 1 kg'
+  skrzypokarp:
+    displayname: <#1E90FF>Skrzypokarp
+    item:
+      material: salmon
+    worth-multiplier: 25.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>25$ <gray>za 1 kg'
+  leszcz:
+    displayname: <#1E90FF>Leszcz
+    item:
+      material: salmon
+    worth-multiplier: 15.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>15$ <gray>za 1 kg'
+  troc_wedrowna:
+    displayname: <#1E90FF>Troć Wędrowna
+    item:
+      material: pufferfish
+    worth-multiplier: 35.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>35$ <gray>za 1 kg'
+  teczowy_pstrag:
+    displayname: <#1E90FF>Tęczowy Pstrąg
+    item:
+      material: cod
+    worth-multiplier: 20.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>20$ <gray>za 1 kg'
+  zloty_karp:
+    displayname: <#1E90FF>Złoty Karp
+    item:
+      material: cod
+    worth-multiplier: 50.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>50$ <gray>za 1 kg'
+  sandacz:
+    displayname: <#1E90FF>Sandacz
+    item:
+      material: salmon
+    worth-multiplier: 40.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>40$ <gray>za 1 kg'
+  sielawa:
+    displayname: <#1E90FF>Sielawa
+    item:
+      material: cod
+    worth-multiplier: 60.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>60$ <gray>za 1 kg'
+  morska_pletwa:
+    displayname: <#1E90FF>Morska Płetwa
+    item:
+      material: pufferfish
+    worth-multiplier: 50.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>50$ <gray>za 1 kg'
+  skrzydlaty_wegorz:
+    displayname: <#1E90FF>Skrzydlaty Węgorz
+    item:
+      material: salmon
+    worth-multiplier: 45.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>45$ <gray>za 1 kg'
+  morska_troc:
+    displayname: <#1E90FF>Morska Troć
+    item:
+      material: pufferfish
+    worth-multiplier: 40.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>40$ <gray>za 1 kg'
+  wedrowny_dorsz:
+    displayname: <#1E90FF>Wędrowny Dorsz
+    item:
+      material: cod
+    worth-multiplier: 40.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>40$ <gray>za 1 kg'
+  karp_koi:
+    displayname: <#1E90FF>Karp Koi
+    item:
+      material: tropical_fish
+    worth-multiplier: 100.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>100$ <gray>za 1 kg'
+  wegorz_wedrowny:
+    displayname: <#1E90FF>Węgorz Wędrowny
+    item:
+      material: cod
+    worth-multiplier: 35.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>35$ <gray>za 1 kg'
+  blotny_szczupak:
+    displayname: <#1E90FF>Błotny Szczupak
+    item:
+      material: tropical_fish
+    worth-multiplier: 30.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>30$ <gray>za 1 kg'
+  wegorz:
+    displayname: <#1E90FF>Węgorz
+    item:
+      material: salmon
+    worth-multiplier: 25.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>25$ <gray>za 1 kg'
+  dorado:
+    displayname: <#1E90FF>Dorado
+    item:
+      material: tropical_fish
+    worth-multiplier: 60.0
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>60$ <gray>za 1 kg'
+  martwa_ryba:
+    displayname: <#FFFFFF>Martwa Ryba
+    item:
+      material: cod
+    worth-multiplier: 0.1
+    journal: false
+    track-in-database: false
+    lore:
+    - '<white>Cena: <#FF945A>0.1$ <gray>za 1 kg'

@@ -1,0 +1,154 @@
+# Wygenerowane z LiteFish: configs/categories/water/Ocean.yml (Ocean)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: ocean
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#37BBF6>{name}
+item:
+  material: seagrass
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - COLD_OCEAN
+  - DEEP_COLD_OCEAN
+  - DEEP_FROZEN_OCEAN
+  - DEEP_LUKEWARM_OCEAN
+  - DEEP_OCEAN
+  - FROZEN_OCEAN
+  - LUKEWARM_OCEAN
+  - OCEAN
+  - WARM_OCEAN
+fish:
+  losos_glebinowy:
+    displayname: Łosoś Głębinowy
+    item:
+      material: salmon
+    weight: 13.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 0.99
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>0.99$ <gray>za 1 kg'
+  dorsz_otchlani:
+    displayname: Dorsz Otchłani
+    item:
+      material: cod
+    weight: 22.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.89
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>0.89$ <gray>za 1 kg'
+  swietlisty_latarnik:
+    displayname: Świetlisty Latarnik
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 1.19
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>1.19$ <gray>za 1 kg'
+  bioluminescencyjna_rozdymka:
+    displayname: Bioluminescencyjna Rozdymka
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 1.39
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>1.39$ <gray>za 1 kg'
+  morska_markiza:
+    displayname: Morska Markiza
+    item:
+      material: salmon
+    weight: 9.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 1.09
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>1.09$ <gray>za 1 kg'
+  lazurowy_szczupak:
+    displayname: Lazurowy Szczupak
+    item:
+      material: cod
+    weight: 11.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.04
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>1.04$ <gray>za 1 kg'
+  eteryczna_gupika:
+    displayname: Eteryczna Gupika
+    item:
+      material: tropical_fish
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 0.89
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>0.89$ <gray>za 1 kg'
+  widmowa_rozdymka:
+    displayname: Widmowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 1.58
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>1.58$ <gray>za 1 kg'
+  diament_glebin:
+    displayname: Diament Głębin
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 1.29
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>1.29$ <gray>za 1 kg'
+  blekitny_dorsz_otchlani:
+    displayname: Błękitny Dorsz Otchłani
+    item:
+      material: cod
+    weight: 8.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.13
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>1.13$ <gray>za 1 kg'

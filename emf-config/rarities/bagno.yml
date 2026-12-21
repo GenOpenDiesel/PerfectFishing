@@ -1,0 +1,147 @@
+# Wygenerowane z LiteFish: configs/categories/water/Swamp.yml (Bagno)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: bagno
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#1C4011>{name}
+item:
+  material: muddy_mangrove_roots
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - MANGROVE_SWAMP
+  - SWAMP
+fish:
+  blotnisty_losos:
+    displayname: Błotnisty Łosoś
+    item:
+      material: salmon
+    weight: 11.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.61
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>0.61$ <gray>za 1 kg'
+  bagienny_dorsz:
+    displayname: Bagienny Dorsz
+    item:
+      material: cod
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 3.0
+    worth-multiplier: 0.51
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>0.51$ <gray>za 1 kg'
+  metna_gupika:
+    displayname: Mętna Gupika
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 0.8
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>0.8$ <gray>za 1 kg'
+  torfowa_rozdymka:
+    displayname: Torfowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 0.96
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>0.96$ <gray>za 1 kg'
+  rozmokly_pstrag:
+    displayname: Rozmokły Pstrąg
+    item:
+      material: salmon
+    weight: 8.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.74
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>0.74$ <gray>za 1 kg'
+  grzezawiskowy_szczupak:
+    displayname: Grzęzawiskowy Szczupak
+    item:
+      material: cod
+    weight: 13.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.56
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>0.56$ <gray>za 1 kg'
+  ponura_gupika:
+    displayname: Ponura Gupika
+    item:
+      material: tropical_fish
+    weight: 22.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 0.47
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>0.47$ <gray>za 1 kg'
+  moczarowa_rozdymka:
+    displayname: Moczarowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 0.94
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>0.94$ <gray>za 1 kg'
+  mroczny_losos:
+    displayname: Mroczny Łosoś
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 0.87
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>0.87$ <gray>za 1 kg'
+  torfowy_okon:
+    displayname: Torfowy Okoń
+    item:
+      material: cod
+    weight: 9.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.64
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>0.64$ <gray>za 1 kg'

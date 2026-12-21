@@ -1,0 +1,152 @@
+# Wygenerowane z LiteFish: configs/categories/water/Desert.yml (Pustynia)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: pustynia
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#FFFE91>{name}
+item:
+  material: sand
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - BADLANDS
+  - DESERT
+  - ERODED_BADLANDS
+  - SAVANNA
+  - SAVANNA_PLATEAU
+  - WINDSWEPT_SAVANNA
+  - WOODED_BADLANDS
+fish:
+  zlota_piaskowka:
+    displayname: Złota Piaskówka
+    item:
+      material: salmon
+    weight: 11.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.46
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>0.46$ <gray>za 1 kg'
+  pustynny_smigacz:
+    displayname: Pustynny Śmigacz
+    item:
+      material: cod
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.43
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>0.43$ <gray>za 1 kg'
+  gupika_zachodu_slonca:
+    displayname: Gupika Zachodu Słońca
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 0.57
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>0.57$ <gray>za 1 kg'
+  wydmowa_rozdymka:
+    displayname: Wydmowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 0.67
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>0.67$ <gray>za 1 kg'
+  piaskowy_wezoryb:
+    displayname: Piaskowy Wężoryb
+    item:
+      material: salmon
+    weight: 8.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.53
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>0.53$ <gray>za 1 kg'
+  mirazowy_szczupak:
+    displayname: Mirażowy Szczupak
+    item:
+      material: cod
+    weight: 13.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.45
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>0.45$ <gray>za 1 kg'
+  oazowa_gupika:
+    displayname: Oazowa Gupika
+    item:
+      material: tropical_fish
+    weight: 22.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 0.35
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>0.35$ <gray>za 1 kg'
+  saharyjska_rozdymka:
+    displayname: Saharyjska Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 0.75
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>0.75$ <gray>za 1 kg'
+  pustynna_mirazowka:
+    displayname: Pustynna Mirażówka
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 0.63
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>0.63$ <gray>za 1 kg'
+  zloty_dorsz_oazy:
+    displayname: Złoty Dorsz Oazy
+    item:
+      material: cod
+    weight: 9.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.5
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>0.5$ <gray>za 1 kg'

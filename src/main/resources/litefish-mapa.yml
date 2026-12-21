@@ -1,0 +1,1466 @@
+# Mapa id ryby LiteFish (PDC litefish:id) -> ryba EvenMoreFish. Wygenerowane przez tools/generuj_emf_config.py.
+# exp = punkty poziomu wedkarza za zlowienie (jak LiteFish), name/color = nazwa do topki wagi.
+fish:
+  '1693162217200':
+    rarity: jaskinie
+    fish: bujna_jaskiniowka
+    name: Bujna Jaskiniówka
+    color: '#96DE23'
+    exp: 15.0
+    price: 1.16
+  '1693162220684':
+    rarity: jaskinie
+    fish: swiecaca_kroplinka
+    name: Świecąca Kroplinka
+    color: '#96DE23'
+    exp: 12.0
+    price: 1.03
+  '1693162224717':
+    rarity: jaskinie
+    fish: bujna_gupika
+    name: Bujna Gupika
+    color: '#96DE23'
+    exp: 18.0
+    price: 1.39
+  '1693162228667':
+    rarity: jaskinie
+    fish: naciekowa_rozdymka
+    name: Naciekowa Rozdymka
+    color: '#96DE23'
+    exp: 20.0
+    price: 1.61
+  '1693162232367':
+    rarity: jaskinie
+    fish: krysztalowa_przejrzystka
+    name: Kryształowa Przejrzystka
+    color: '#96DE23'
+    exp: 17.0
+    price: 1.28
+  '1693162235900':
+    rarity: jaskinie
+    fish: swietlisty_dorsz_stalaktytowy
+    name: Świetlisty Dorsz Stalaktytowy
+    color: '#96DE23'
+    exp: 14.0
+    price: 1.21
+  '1693162239967':
+    rarity: jaskinie
+    fish: promienna_gupika
+    name: Promienna Gupika
+    color: '#96DE23'
+    exp: 8.0
+    price: 1.03
+  '1693162244884':
+    rarity: jaskinie
+    fish: kapilisciowa_rozdymka
+    name: Kapiliściowa Rozdymka
+    color: '#96DE23'
+    exp: 22.0
+    price: 1.85
+  '1693162248367':
+    rarity: jaskinie
+    fish: bujna_lazurytowka
+    name: Bujna Lazurytówka
+    color: '#96DE23'
+    exp: 16.0
+    price: 1.51
+  '1693162252017':
+    rarity: jaskinie
+    fish: naciekowy_poszukiwacz
+    name: Naciekowy Poszukiwacz
+    color: '#96DE23'
+    exp: 13.0
+    price: 1.32
+  '1693162444285':
+    rarity: gleboka_ciemnosc
+    fish: otchlanna_cieniowka
+    name: Otchłanna Cieniówka
+    color: '#3712A8'
+    exp: 15.0
+    price: 2.3
+  '1693162448185':
+    rarity: gleboka_ciemnosc
+    fish: mrocznica
+    name: Mrocznica
+    color: '#3712A8'
+    exp: 12.0
+    price: 2.12
+  '1693162453552':
+    rarity: gleboka_ciemnosc
+    fish: gupika_wiecznej_otchlani
+    name: Gupika Wiecznej Otchłani
+    color: '#3712A8'
+    exp: 18.0
+    price: 2.57
+  '1693162456452':
+    rarity: gleboka_ciemnosc
+    fish: pociemniala_rozdymka
+    name: Pociemniała Rozdymka
+    color: '#3712A8'
+    exp: 20.0
+    price: 2.89
+  '1693162460402':
+    rarity: gleboka_ciemnosc
+    fish: cienisty_losos
+    name: Cienisty Łosoś
+    color: '#3712A8'
+    exp: 17.0
+    price: 2.45
+  '1693162463602':
+    rarity: gleboka_ciemnosc
+    fish: zmierzchowy_dorsz
+    name: Zmierzchowy Dorsz
+    color: '#3712A8'
+    exp: 14.0
+    price: 2.34
+  '1693162466436':
+    rarity: gleboka_ciemnosc
+    fish: spowita_gupika
+    name: Spowita Gupika
+    color: '#3712A8'
+    exp: 8.0
+    price: 2.12
+  '1693162470369':
+    rarity: gleboka_ciemnosc
+    fish: hebanowa_rozdymka
+    name: Hebanowa Rozdymka
+    color: '#3712A8'
+    exp: 22.0
+    price: 3.19
+  '1693162473435':
+    rarity: gleboka_ciemnosc
+    fish: nocna_cieniopletwa
+    name: Nocna Cieniopłetwa
+    color: '#3712A8'
+    exp: 16.0
+    price: 2.72
+  '1693162476352':
+    rarity: gleboka_ciemnosc
+    fish: dorsz_zagadki_otchlani
+    name: Dorsz Zagadki Otchłani
+    color: '#3712A8'
+    exp: 13.0
+    price: 2.48
+  '1693161375111':
+    rarity: pustynia
+    fish: zlota_piaskowka
+    name: Złota Piaskówka
+    color: '#FFFE91'
+    exp: 15.0
+    price: 0.46
+  '1693161378544':
+    rarity: pustynia
+    fish: pustynny_smigacz
+    name: Pustynny Śmigacz
+    color: '#FFFE91'
+    exp: 12.0
+    price: 0.43
+  '1693161381811':
+    rarity: pustynia
+    fish: gupika_zachodu_slonca
+    name: Gupika Zachodu Słońca
+    color: '#FFFE91'
+    exp: 18.0
+    price: 0.57
+  '1693161385077':
+    rarity: pustynia
+    fish: wydmowa_rozdymka
+    name: Wydmowa Rozdymka
+    color: '#FFFE91'
+    exp: 20.0
+    price: 0.67
+  '1693161388696':
+    rarity: pustynia
+    fish: piaskowy_wezoryb
+    name: Piaskowy Wężoryb
+    color: '#FFFE91'
+    exp: 14.0
+    price: 0.53
+  '1693161393127':
+    rarity: pustynia
+    fish: mirazowy_szczupak
+    name: Mirażowy Szczupak
+    color: '#FFFE91'
+    exp: 11.0
+    price: 0.45
+  '1693161398410':
+    rarity: pustynia
+    fish: oazowa_gupika
+    name: Oazowa Gupika
+    color: '#FFFE91'
+    exp: 8.0
+    price: 0.35
+  '1693161401460':
+    rarity: pustynia
+    fish: saharyjska_rozdymka
+    name: Saharyjska Rozdymka
+    color: '#FFFE91'
+    exp: 22.0
+    price: 0.75
+  '1693161404711':
+    rarity: pustynia
+    fish: pustynna_mirazowka
+    name: Pustynna Mirażówka
+    color: '#FFFE91'
+    exp: 16.0
+    price: 0.63
+  '1693161408027':
+    rarity: pustynia
+    fish: zloty_dorsz_oazy
+    name: Złoty Dorsz Oazy
+    color: '#FFFE91'
+    exp: 12.0
+    price: 0.5
+  '1693161236976':
+    rarity: dzungla
+    fish: dzunglowa_klejnotka
+    name: Dżunglowa Klejnotka
+    color: '#6DF743'
+    exp: 15.0
+    price: 0.39
+  '1693161240693':
+    rarity: dzungla
+    fish: barwny_dorsz
+    name: Barwny Dorsz
+    color: '#6DF743'
+    exp: 10.0
+    price: 0.33
+  '1693161244576':
+    rarity: dzungla
+    fish: egzotyczna_papugoryba
+    name: Egzotyczna Papugoryba
+    color: '#6DF743'
+    exp: 18.0
+    price: 0.48
+  '1693161247776':
+    rarity: dzungla
+    fish: rozdymka_deszczowego_lasu
+    name: Rozdymka Deszczowego Lasu
+    color: '#6DF743'
+    exp: 20.0
+    price: 0.57
+  '1693161252426':
+    rarity: dzungla
+    fish: bujny_losos
+    name: Bujny Łosoś
+    color: '#6DF743'
+    exp: 14.0
+    price: 0.43
+  '1693161257125':
+    rarity: dzungla
+    fish: szmaragdowy_szczupak
+    name: Szmaragdowy Szczupak
+    color: '#6DF743'
+    exp: 11.0
+    price: 0.37
+  '1693161260577':
+    rarity: dzungla
+    fish: mistyczna_gupika
+    name: Mistyczna Gupika
+    color: '#6DF743'
+    exp: 8.0
+    price: 0.29
+  '1693161265577':
+    rarity: dzungla
+    fish: zakleta_rozdymka
+    name: Zaklęta Rozdymka
+    color: '#6DF743'
+    exp: 22.0
+    price: 0.62
+  '1693161269943':
+    rarity: dzungla
+    fish: dzunglowa_jaguarka
+    name: Dżunglowa Jaguarka
+    color: '#6DF743'
+    exp: 16.0
+    price: 0.53
+  '1693161273093':
+    rarity: dzungla
+    fish: eteryczny_dorsz
+    name: Eteryczny Dorsz
+    color: '#6DF743'
+    exp: 12.0
+    price: 0.41
+  '1693162003982':
+    rarity: grzyby
+    fish: mistyczna_grzybowka
+    name: Mistyczna Grzybówka
+    color: '#7F82BB'
+    exp: 15.0
+    price: 0.88
+  '1693162006882':
+    rarity: grzyby
+    fish: grzybowy_dorsz
+    name: Grzybowy Dorsz
+    color: '#7F82BB'
+    exp: 12.0
+    price: 1.67
+  '1693162011715':
+    rarity: grzyby
+    fish: zakleta_gupika
+    name: Zaklęta Gupika
+    color: '#7F82BB'
+    exp: 18.0
+    price: 2.02
+  '1693162015148':
+    rarity: grzyby
+    fish: upiorna_rozdymka
+    name: Upiorna Rozdymka
+    color: '#7F82BB'
+    exp: 20.0
+    price: 2.29
+  '1693162018182':
+    rarity: grzyby
+    fish: swietliste_grzybooko
+    name: Świetliste Grzybooko
+    color: '#7F82BB'
+    exp: 17.0
+    price: 1.89
+  '1693162021549':
+    rarity: grzyby
+    fish: blaskokapeluszowy_szczupak
+    name: Blaskokapeluszowy Szczupak
+    color: '#7F82BB'
+    exp: 14.0
+    price: 1.84
+  '1693162025082':
+    rarity: grzyby
+    fish: grzybowa_mirazowka
+    name: Grzybowa Mirażówka
+    color: '#7F82BB'
+    exp: 8.0
+    price: 1.67
+  '1693162028498':
+    rarity: grzyby
+    fish: mistyczna_rozdymka
+    name: Mistyczna Rozdymka
+    color: '#7F82BB'
+    exp: 22.0
+    price: 2.56
+  '1693162033001':
+    rarity: grzyby
+    fish: wrozkowa_kapeluszowka
+    name: Wróżkowa Kapeluszówka
+    color: '#7F82BB'
+    exp: 16.0
+    price: 2.18
+  '1693162036498':
+    rarity: grzyby
+    fish: mistyczny_dorsz_grzybni
+    name: Mistyczny Dorsz Grzybni
+    color: '#7F82BB'
+    exp: 13.0
+    price: 1.99
+  '1693161647646':
+    rarity: ocean
+    fish: losos_glebinowy
+    name: Łosoś Głębinowy
+    color: '#37BBF6'
+    exp: 20.0
+    price: 0.99
+  '1693161652013':
+    rarity: ocean
+    fish: dorsz_otchlani
+    name: Dorsz Otchłani
+    color: '#37BBF6'
+    exp: 15.0
+    price: 0.89
+  '1693161655546':
+    rarity: ocean
+    fish: swietlisty_latarnik
+    name: Świetlisty Latarnik
+    color: '#37BBF6'
+    exp: 18.0
+    price: 1.19
+  '1693161658563':
+    rarity: ocean
+    fish: bioluminescencyjna_rozdymka
+    name: Bioluminescencyjna Rozdymka
+    color: '#37BBF6'
+    exp: 20.0
+    price: 1.39
+  '1693161661946':
+    rarity: ocean
+    fish: morska_markiza
+    name: Morska Markiza
+    color: '#37BBF6'
+    exp: 17.0
+    price: 1.09
+  '1693161665048':
+    rarity: ocean
+    fish: lazurowy_szczupak
+    name: Lazurowy Szczupak
+    color: '#37BBF6'
+    exp: 14.0
+    price: 1.04
+  '1693161668130':
+    rarity: ocean
+    fish: eteryczna_gupika
+    name: Eteryczna Gupika
+    color: '#37BBF6'
+    exp: 8.0
+    price: 0.89
+  '1693161671396':
+    rarity: ocean
+    fish: widmowa_rozdymka
+    name: Widmowa Rozdymka
+    color: '#37BBF6'
+    exp: 22.0
+    price: 1.58
+  '1693161674046':
+    rarity: ocean
+    fish: diament_glebin
+    name: Diament Głębin
+    color: '#37BBF6'
+    exp: 16.0
+    price: 1.29
+  '1693161678880':
+    rarity: ocean
+    fish: blekitny_dorsz_otchlani
+    name: Błękitny Dorsz Otchłani
+    color: '#37BBF6'
+    exp: 13.0
+    price: 1.13
+  '1693160088433':
+    rarity: snieg
+    fish: arktyczny_losos
+    name: Arktyczny Łosoś
+    color: '#9FFCFD'
+    exp: 8.0
+    price: 0.5
+  '1693160092300':
+    rarity: snieg
+    fish: polnocny_dorsz
+    name: Północny Dorsz
+    color: '#9FFCFD'
+    exp: 5.0
+    price: 0.4
+  '1693160096700':
+    rarity: snieg
+    fish: kolorowa_gupika
+    name: Kolorowa Gupika
+    color: '#9FFCFD'
+    exp: 10.0
+    price: 0.65
+  '1693160102500':
+    rarity: snieg
+    fish: kolczasta_rozdymka
+    name: Kolczasta Rozdymka
+    color: '#9FFCFD'
+    exp: 20.0
+    price: 0.8
+  '1693160106801':
+    rarity: snieg
+    fish: szkarlatny_pstrag
+    name: Szkarłatny Pstrąg
+    color: '#9FFCFD'
+    exp: 15.0
+    price: 0.7
+  '1693160110801':
+    rarity: snieg
+    fish: lodowy_szczupak
+    name: Lodowy Szczupak
+    color: '#9FFCFD'
+    exp: 12.0
+    price: 0.6
+  '1693160114718':
+    rarity: snieg
+    fish: lodowcowa_makrela
+    name: Lodowcowa Makrela
+    color: '#9FFCFD'
+    exp: 7.0
+    price: 0.45
+  '1693160118200':
+    rarity: snieg
+    fish: arktyczna_fladra
+    name: Arktyczna Flądra
+    color: '#9FFCFD'
+    exp: 5.0
+    price: 0.35
+  '1693160123017':
+    rarity: snieg
+    fish: zorzowy_sledz
+    name: Zorzowy Śledź
+    color: '#9FFCFD'
+    exp: 9.0
+    price: 0.55
+  '1693160126568':
+    rarity: snieg
+    fish: zmrozony_okon
+    name: Zmrożony Okoń
+    color: '#9FFCFD'
+    exp: 18.0
+    price: 0.75
+  '1693161051442':
+    rarity: bagno
+    fish: blotnisty_losos
+    name: Błotnisty Łosoś
+    color: '#1C4011'
+    exp: 10.0
+    price: 0.61
+  '1693161055042':
+    rarity: bagno
+    fish: bagienny_dorsz
+    name: Bagienny Dorsz
+    color: '#1C4011'
+    exp: 8.0
+    price: 0.51
+  '1693161059158':
+    rarity: bagno
+    fish: metna_gupika
+    name: Mętna Gupika
+    color: '#1C4011'
+    exp: 12.0
+    price: 0.8
+  '1693161064425':
+    rarity: bagno
+    fish: torfowa_rozdymka
+    name: Torfowa Rozdymka
+    color: '#1C4011'
+    exp: 18.0
+    price: 0.96
+  '1693161068258':
+    rarity: bagno
+    fish: rozmokly_pstrag
+    name: Rozmokły Pstrąg
+    color: '#1C4011'
+    exp: 15.0
+    price: 0.74
+  '1693161071658':
+    rarity: bagno
+    fish: grzezawiskowy_szczupak
+    name: Grzęzawiskowy Szczupak
+    color: '#1C4011'
+    exp: 11.0
+    price: 0.56
+  '1693161076508':
+    rarity: bagno
+    fish: ponura_gupika
+    name: Ponura Gupika
+    color: '#1C4011'
+    exp: 7.0
+    price: 0.47
+  '1693161080341':
+    rarity: bagno
+    fish: moczarowa_rozdymka
+    name: Moczarowa Rozdymka
+    color: '#1C4011'
+    exp: 20.0
+    price: 0.94
+  '1693161083608':
+    rarity: bagno
+    fish: mroczny_losos
+    name: Mroczny Łosoś
+    color: '#1C4011'
+    exp: 17.0
+    price: 0.87
+  '1693161087108':
+    rarity: bagno
+    fish: torfowy_okon
+    name: Torfowy Okoń
+    color: '#1C4011'
+    exp: 11.0
+    price: 0.64
+  '1693160807857':
+    rarity: umiarkowany
+    fish: lesny_losos
+    name: Leśny Łosoś
+    color: '#5ED63A'
+    exp: 10.0
+    price: 0.45
+  '1693160825756':
+    rarity: umiarkowany
+    fish: omszaly_dorsz
+    name: Omszały Dorsz
+    color: '#5ED63A'
+    exp: 8.0
+    price: 0.36
+  '1693160830023':
+    rarity: umiarkowany
+    fish: szmaragdowa_gupika
+    name: Szmaragdowa Gupika
+    color: '#5ED63A'
+    exp: 12.0
+    price: 0.59
+  '1693160834023':
+    rarity: umiarkowany
+    fish: lisciasta_rozdymka
+    name: Liściasta Rozdymka
+    color: '#5ED63A'
+    exp: 18.0
+    price: 0.72
+  '1693160837540':
+    rarity: umiarkowany
+    fish: zorzowy_pstrag
+    name: Zorzowy Pstrąg
+    color: '#5ED63A'
+    exp: 15.0
+    price: 0.62
+  '1693160840773':
+    rarity: umiarkowany
+    fish: lakowy_szczupak
+    name: Łąkowy Szczupak
+    color: '#5ED63A'
+    exp: 11.0
+    price: 0.55
+  '1693160844073':
+    rarity: umiarkowany
+    fish: wietrzna_gupika
+    name: Wietrzna Gupika
+    color: '#5ED63A'
+    exp: 7.0
+    price: 0.41
+  '1693160848340':
+    rarity: umiarkowany
+    fish: rosista_rozdymka
+    name: Rosista Rozdymka
+    color: '#5ED63A'
+    exp: 5.0
+    price: 0.32
+  '1693160852791':
+    rarity: umiarkowany
+    fish: cichy_strumieniowiec
+    name: Cichy Strumieniowiec
+    color: '#5ED63A'
+    exp: 9.0
+    price: 0.5
+  '1693160856773':
+    rarity: umiarkowany
+    fish: spokojny_okon
+    name: Spokojny Okoń
+    color: '#5ED63A'
+    exp: 16.0
+    price: 0.62
+  '1744134259665':
+    rarity: archiwalne
+    fish: zlota_rybka
+    name: Złota Rybka
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1744134260850':
+    rarity: archiwalne
+    fish: blazenek
+    name: Błazenek
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1744134261963':
+    rarity: archiwalne
+    fish: widmo
+    name: Widmo
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1744134262923':
+    rarity: archiwalne
+    fish: morze_w_szklance
+    name: Morze w Szklance
+    color: '#4F99EC'
+    exp: 0.0
+    price: 35.0
+  '1744134263840':
+    rarity: archiwalne
+    fish: morska_lodka
+    name: Morska Łódka
+    color: '#4F99EC'
+    exp: 0.0
+    price: 20.0
+  '1744134266319':
+    rarity: archiwalne
+    fish: blazenek_morski
+    name: Błazenek Morski
+    color: '#4F99EC'
+    exp: 0.0
+    price: 15.0
+  '1744134265057':
+    rarity: archiwalne
+    fish: zielona_zaba_rybna
+    name: Zielona Żaba Rybna
+    color: '#4F99EC'
+    exp: 0.0
+    price: 15.0
+  '1744134268876':
+    rarity: archiwalne
+    fish: karas
+    name: Karaś
+    color: '#4F99EC'
+    exp: 0.0
+    price: 5.0
+  '1744134267488':
+    rarity: archiwalne
+    fish: morska_perla
+    name: Morska Perła
+    color: '#4F99EC'
+    exp: 0.0
+    price: 80.0
+  '1744134270327':
+    rarity: archiwalne
+    fish: karas_zlocisty
+    name: Karaś Złocisty
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1744134271728':
+    rarity: archiwalne
+    fish: zielona_rybka_zmierzchu
+    name: Zielona Rybka Zmierzchu
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1744134273062':
+    rarity: archiwalne
+    fish: troc_potokowa
+    name: Troć Potokowa
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1744134274593':
+    rarity: archiwalne
+    fish: wielki_blazenek
+    name: Wielki Błazenek
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1744134275870':
+    rarity: archiwalne
+    fish: pstrag_jaskiniowy
+    name: Pstrąg Jaskiniowy
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1744134277575':
+    rarity: archiwalne
+    fish: zlocisty_troc
+    name: Złocisty Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 50.0
+  '1744134278911':
+    rarity: archiwalne
+    fish: pstrag_potokowy
+    name: Pstrąg Potokowy
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1744134280476':
+    rarity: archiwalne
+    fish: czerwony_troc
+    name: Czerwony Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 45.0
+  '1744134281682':
+    rarity: archiwalne
+    fish: lodowa_troc
+    name: Lodowa Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 50.0
+  '1744142365777':
+    rarity: archiwalne
+    fish: czarna_troc
+    name: Czarna Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 45.0
+  '1744142367129':
+    rarity: archiwalne
+    fish: perlowa_morska_roza
+    name: Perłowa Morska Róża
+    color: '#1E90FF'
+    exp: 0.0
+    price: 70.0
+  '1744142368434':
+    rarity: archiwalne
+    fish: szmaragdowa_troc
+    name: Szmaragdowa Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1744142369825':
+    rarity: archiwalne
+    fish: mandarynkowy_karp
+    name: Mandarynkowy Karp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 20.0
+  '1744142371017':
+    rarity: archiwalne
+    fish: skrzypokarp
+    name: Skrzypokarp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 25.0
+  '1744142372261':
+    rarity: archiwalne
+    fish: leszcz
+    name: Leszcz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 15.0
+  '1744142373633':
+    rarity: archiwalne
+    fish: troc_wedrowna
+    name: Troć Wędrowna
+    color: '#1E90FF'
+    exp: 0.0
+    price: 35.0
+  '1744142375114':
+    rarity: archiwalne
+    fish: teczowy_pstrag
+    name: Tęczowy Pstrąg
+    color: '#1E90FF'
+    exp: 0.0
+    price: 20.0
+  '1744142377575':
+    rarity: archiwalne
+    fish: zloty_karp
+    name: Złoty Karp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 50.0
+  '1744142378883':
+    rarity: archiwalne
+    fish: sandacz
+    name: Sandacz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1744142380131':
+    rarity: archiwalne
+    fish: sielawa
+    name: Sielawa
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1744142381446':
+    rarity: archiwalne
+    fish: morska_pletwa
+    name: Morska Płetwa
+    color: '#1E90FF'
+    exp: 0.0
+    price: 50.0
+  '1744142382993':
+    rarity: archiwalne
+    fish: skrzydlaty_wegorz
+    name: Skrzydlaty Węgorz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 45.0
+  '1744142384450':
+    rarity: archiwalne
+    fish: morska_troc
+    name: Morska Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1744142386101':
+    rarity: archiwalne
+    fish: wedrowny_dorsz
+    name: Wędrowny Dorsz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1744142387743':
+    rarity: archiwalne
+    fish: karp_koi
+    name: Karp Koi
+    color: '#1E90FF'
+    exp: 0.0
+    price: 100.0
+  '1744142389194':
+    rarity: archiwalne
+    fish: wegorz_wedrowny
+    name: Węgorz Wędrowny
+    color: '#1E90FF'
+    exp: 0.0
+    price: 35.0
+  '1744142390503':
+    rarity: archiwalne
+    fish: blotny_szczupak
+    name: Błotny Szczupak
+    color: '#1E90FF'
+    exp: 0.0
+    price: 30.0
+  '1744142391779':
+    rarity: archiwalne
+    fish: wegorz
+    name: Węgorz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 25.0
+  '1744142393229':
+    rarity: archiwalne
+    fish: dorado
+    name: Dorado
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1744510590185':
+    rarity: archiwalne
+    fish: martwa_ryba
+    name: Martwa Ryba
+    color: '#FFFFFF'
+    exp: 0.0
+    price: 0.10000000000000009
+  '1744510632278':
+    rarity: archiwalne
+    fish: martwa_ryba
+    name: Martwa Ryba
+    color: '#FFFFFF'
+    exp: 0.0
+    price: 0.1
+  '1745577388118':
+    rarity: archiwalne
+    fish: zlota_rybka
+    name: Złota Rybka
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1745577389344':
+    rarity: archiwalne
+    fish: blazenek
+    name: Błazenek
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1745577391000':
+    rarity: archiwalne
+    fish: widmo
+    name: Widmo
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1745577393972':
+    rarity: archiwalne
+    fish: morze_w_szklance
+    name: Morze w Szklance
+    color: '#4F99EC'
+    exp: 0.0
+    price: 35.0
+  '1745577395423':
+    rarity: archiwalne
+    fish: morska_lodka
+    name: Morska Łódka
+    color: '#4F99EC'
+    exp: 0.0
+    price: 20.0
+  '1745577396786':
+    rarity: archiwalne
+    fish: blazenek_morski
+    name: Błazenek Morski
+    color: '#4F99EC'
+    exp: 0.0
+    price: 15.0
+  '1745577398024':
+    rarity: archiwalne
+    fish: zielona_zaba_rybna
+    name: Zielona Żaba Rybna
+    color: '#4F99EC'
+    exp: 0.0
+    price: 15.0
+  '1745577404258':
+    rarity: archiwalne
+    fish: karas
+    name: Karaś
+    color: '#4F99EC'
+    exp: 0.0
+    price: 5.0
+  '1745577406243':
+    rarity: archiwalne
+    fish: morska_perla
+    name: Morska Perła
+    color: '#4F99EC'
+    exp: 0.0
+    price: 80.0
+  '1745577407594':
+    rarity: archiwalne
+    fish: karas_zlocisty
+    name: Karaś Złocisty
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1745577408956':
+    rarity: archiwalne
+    fish: zielona_rybka_zmierzchu
+    name: Zielona Rybka Zmierzchu
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1745577410177':
+    rarity: archiwalne
+    fish: troc_potokowa
+    name: Troć Potokowa
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1745577411233':
+    rarity: archiwalne
+    fish: wielki_blazenek
+    name: Wielki Błazenek
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1745577412745':
+    rarity: archiwalne
+    fish: pstrag_jaskiniowy
+    name: Pstrąg Jaskiniowy
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1745577414611':
+    rarity: archiwalne
+    fish: zlocisty_troc
+    name: Złocisty Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 50.0
+  '1745577416220':
+    rarity: archiwalne
+    fish: pstrag_potokowy
+    name: Pstrąg Potokowy
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1745577417451':
+    rarity: archiwalne
+    fish: czerwony_troc
+    name: Czerwony Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 45.0
+  '1745577418647':
+    rarity: archiwalne
+    fish: lodowa_troc
+    name: Lodowa Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 50.0
+  '1745577420003':
+    rarity: archiwalne
+    fish: martwa_ryba
+    name: Martwa Ryba
+    color: '#FFFFFF'
+    exp: 0.0
+    price: 0.1
+  '1745577780404':
+    rarity: archiwalne
+    fish: zlota_rybka
+    name: Złota Rybka
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1745577781694':
+    rarity: archiwalne
+    fish: blazenek
+    name: Błazenek
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1745577782744':
+    rarity: archiwalne
+    fish: widmo
+    name: Widmo
+    color: '#4F99EC'
+    exp: 0.0
+    price: 10.0
+  '1745577783788':
+    rarity: archiwalne
+    fish: morze_w_szklance
+    name: Morze w Szklance
+    color: '#4F99EC'
+    exp: 0.0
+    price: 35.0
+  '1745577785096':
+    rarity: archiwalne
+    fish: morska_lodka
+    name: Morska Łódka
+    color: '#4F99EC'
+    exp: 0.0
+    price: 20.0
+  '1745577786252':
+    rarity: archiwalne
+    fish: blazenek_morski
+    name: Błazenek Morski
+    color: '#4F99EC'
+    exp: 0.0
+    price: 15.0
+  '1745577788565':
+    rarity: archiwalne
+    fish: zielona_zaba_rybna
+    name: Zielona Żaba Rybna
+    color: '#4F99EC'
+    exp: 0.0
+    price: 15.0
+  '1745577790105':
+    rarity: archiwalne
+    fish: karas
+    name: Karaś
+    color: '#4F99EC'
+    exp: 0.0
+    price: 5.0
+  '1745577791401':
+    rarity: archiwalne
+    fish: morska_perla
+    name: Morska Perła
+    color: '#4F99EC'
+    exp: 0.0
+    price: 80.0
+  '1745577792600':
+    rarity: archiwalne
+    fish: karas_zlocisty
+    name: Karaś Złocisty
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1745577793736':
+    rarity: archiwalne
+    fish: zielona_rybka_zmierzchu
+    name: Zielona Rybka Zmierzchu
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1745577794896':
+    rarity: archiwalne
+    fish: troc_potokowa
+    name: Troć Potokowa
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1745577796150':
+    rarity: archiwalne
+    fish: wielki_blazenek
+    name: Wielki Błazenek
+    color: '#4F99EC'
+    exp: 0.0
+    price: 25.0
+  '1745577797372':
+    rarity: archiwalne
+    fish: pstrag_jaskiniowy
+    name: Pstrąg Jaskiniowy
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1745577798630':
+    rarity: archiwalne
+    fish: zlocisty_troc
+    name: Złocisty Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 50.0
+  '1745577800030':
+    rarity: archiwalne
+    fish: pstrag_potokowy
+    name: Pstrąg Potokowy
+    color: '#4F99EC'
+    exp: 0.0
+    price: 30.0
+  '1745577801180':
+    rarity: archiwalne
+    fish: czerwony_troc
+    name: Czerwony Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 45.0
+  '1745577802387':
+    rarity: archiwalne
+    fish: lodowa_troc
+    name: Lodowa Troć
+    color: '#4F99EC'
+    exp: 0.0
+    price: 50.0
+  '1745577886225':
+    rarity: archiwalne
+    fish: czarna_troc
+    name: Czarna Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 45.0
+  '1745577888347':
+    rarity: archiwalne
+    fish: perlowa_morska_roza
+    name: Perłowa Morska Róża
+    color: '#1E90FF'
+    exp: 0.0
+    price: 70.0
+  '1745577889727':
+    rarity: archiwalne
+    fish: szmaragdowa_troc
+    name: Szmaragdowa Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1745577891115':
+    rarity: archiwalne
+    fish: mandarynkowy_karp
+    name: Mandarynkowy Karp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 20.0
+  '1745577892594':
+    rarity: archiwalne
+    fish: skrzypokarp
+    name: Skrzypokarp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 25.0
+  '1745577893812':
+    rarity: archiwalne
+    fish: leszcz
+    name: Leszcz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 15.0
+  '1745577895127':
+    rarity: archiwalne
+    fish: troc_wedrowna
+    name: Troć Wędrowna
+    color: '#1E90FF'
+    exp: 0.0
+    price: 35.0
+  '1745577896236':
+    rarity: archiwalne
+    fish: teczowy_pstrag
+    name: Tęczowy Pstrąg
+    color: '#1E90FF'
+    exp: 0.0
+    price: 20.0
+  '1745577897614':
+    rarity: archiwalne
+    fish: zloty_karp
+    name: Złoty Karp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 50.0
+  '1745577899322':
+    rarity: archiwalne
+    fish: sandacz
+    name: Sandacz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1745577906141':
+    rarity: archiwalne
+    fish: sielawa
+    name: Sielawa
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1745577907264':
+    rarity: archiwalne
+    fish: morska_pletwa
+    name: Morska Płetwa
+    color: '#1E90FF'
+    exp: 0.0
+    price: 50.0
+  '1745577908442':
+    rarity: archiwalne
+    fish: skrzydlaty_wegorz
+    name: Skrzydlaty Węgorz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 45.0
+  '1745577909373':
+    rarity: archiwalne
+    fish: morska_troc
+    name: Morska Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1745577910572':
+    rarity: archiwalne
+    fish: wedrowny_dorsz
+    name: Wędrowny Dorsz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1745577911676':
+    rarity: archiwalne
+    fish: karp_koi
+    name: Karp Koi
+    color: '#1E90FF'
+    exp: 0.0
+    price: 100.0
+  '1745577912924':
+    rarity: archiwalne
+    fish: wegorz_wedrowny
+    name: Węgorz Wędrowny
+    color: '#1E90FF'
+    exp: 0.0
+    price: 35.0
+  '1745577914830':
+    rarity: archiwalne
+    fish: blotny_szczupak
+    name: Błotny Szczupak
+    color: '#1E90FF'
+    exp: 0.0
+    price: 30.0
+  '1745577916110':
+    rarity: archiwalne
+    fish: wegorz
+    name: Węgorz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 25.0
+  '1745577917221':
+    rarity: archiwalne
+    fish: dorado
+    name: Dorado
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1745577918388':
+    rarity: archiwalne
+    fish: martwa_ryba
+    name: Martwa Ryba
+    color: '#FFFFFF'
+    exp: 0.0
+    price: 0.1
+  '1745577930834':
+    rarity: archiwalne
+    fish: czarna_troc
+    name: Czarna Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 45.0
+  '1745577931898':
+    rarity: archiwalne
+    fish: perlowa_morska_roza
+    name: Perłowa Morska Róża
+    color: '#1E90FF'
+    exp: 0.0
+    price: 70.0
+  '1745577932952':
+    rarity: archiwalne
+    fish: szmaragdowa_troc
+    name: Szmaragdowa Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1745577934196':
+    rarity: archiwalne
+    fish: mandarynkowy_karp
+    name: Mandarynkowy Karp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 20.0
+  '1745577935260':
+    rarity: archiwalne
+    fish: skrzypokarp
+    name: Skrzypokarp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 25.0
+  '1745577936498':
+    rarity: archiwalne
+    fish: leszcz
+    name: Leszcz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 15.0
+  '1745577937864':
+    rarity: archiwalne
+    fish: troc_wedrowna
+    name: Troć Wędrowna
+    color: '#1E90FF'
+    exp: 0.0
+    price: 35.0
+  '1745577939026':
+    rarity: archiwalne
+    fish: teczowy_pstrag
+    name: Tęczowy Pstrąg
+    color: '#1E90FF'
+    exp: 0.0
+    price: 20.0
+  '1745577940389':
+    rarity: archiwalne
+    fish: zloty_karp
+    name: Złoty Karp
+    color: '#1E90FF'
+    exp: 0.0
+    price: 50.0
+  '1745577941484':
+    rarity: archiwalne
+    fish: sandacz
+    name: Sandacz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1745577942552':
+    rarity: archiwalne
+    fish: sielawa
+    name: Sielawa
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1745577943549':
+    rarity: archiwalne
+    fish: morska_pletwa
+    name: Morska Płetwa
+    color: '#1E90FF'
+    exp: 0.0
+    price: 50.0
+  '1745577944726':
+    rarity: archiwalne
+    fish: skrzydlaty_wegorz
+    name: Skrzydlaty Węgorz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 45.0
+  '1745577945872':
+    rarity: archiwalne
+    fish: morska_troc
+    name: Morska Troć
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1745577947398':
+    rarity: archiwalne
+    fish: wedrowny_dorsz
+    name: Wędrowny Dorsz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 40.0
+  '1745577948468':
+    rarity: archiwalne
+    fish: karp_koi
+    name: Karp Koi
+    color: '#1E90FF'
+    exp: 0.0
+    price: 100.0
+  '1745577949610':
+    rarity: archiwalne
+    fish: wegorz_wedrowny
+    name: Węgorz Wędrowny
+    color: '#1E90FF'
+    exp: 0.0
+    price: 35.0
+  '1745577950621':
+    rarity: archiwalne
+    fish: blotny_szczupak
+    name: Błotny Szczupak
+    color: '#1E90FF'
+    exp: 0.0
+    price: 30.0
+  '1745577951940':
+    rarity: archiwalne
+    fish: wegorz
+    name: Węgorz
+    color: '#1E90FF'
+    exp: 0.0
+    price: 25.0
+  '1745577953041':
+    rarity: archiwalne
+    fish: dorado
+    name: Dorado
+    color: '#1E90FF'
+    exp: 0.0
+    price: 60.0
+  '1745577954168':
+    rarity: archiwalne
+    fish: martwa_ryba
+    name: Martwa Ryba
+    color: '#FFFFFF'
+    exp: 0.0
+    price: 0.1

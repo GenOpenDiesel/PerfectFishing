@@ -1,0 +1,54 @@
+# Configuration for the confirmation Sell GUI, shown when /emf shop is used, after clicking a sell button.
+
+title: <#006F86>Sprzedaż ryb (potwierdź)
+layout:
+  - "iiiiiiiii"
+  - "iiiiiiiii"
+  - "iiiiiiiii"
+  - "   s a   "
+filler: light_blue_stained_glass_pane
+# The character to use for the slots where players can place fish.
+deposit-character: i
+
+sell-item:
+  item:
+    material: GOLD_INGOT
+    displayname: <bold><gold>Potwierdź sprzedaż
+    lore:
+      - <dark_gray>Sklep rybny
+      - ''
+      - <gray>Wartość » <yellow>{sell-price}
+      - ''
+      - <gray>Sell your fish here to make
+      - <gray>some extra money.
+      - ''
+      - <yellow>» (LPM) sprzedaj ryby.
+      - <gray>» (PPM) anuluj.
+  character: s
+  click-action:
+    left: sell-shop-confirm
+    right: full-exit
+
+sell-all-item:
+  item:
+    material: COD_BUCKET
+    displayname: <bold><gold>Potwierdź sprzedaż wszystkiego
+    lore:
+      - <dark_gray>Ekwipunek
+      - ''
+      - <gray>Wartość » <yellow>{sell-all-price}
+      - ''
+      - <gray>Click this button to sell
+      - <gray>the fish in your inventory to
+      - <gray>make some extra money.
+      - ''
+      - <yellow>» (LPM) sprzedaj ryby.
+      - <gray>» (PPM) anuluj.
+  character: a
+  click-action:
+    left: sell-inventory-confirm
+    right: full-exit
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

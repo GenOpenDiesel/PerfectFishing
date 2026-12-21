@@ -21,6 +21,15 @@ import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.java.JavaPlugin;
+import io.papermc.paper.threadedregions.scheduler.ScheduledTask;
+import pl.bfscode.perfectfishing.lite.AnglerData;
+import pl.bfscode.perfectfishing.lite.EmfBridge;
+import pl.bfscode.perfectfishing.lite.LfishCommand;
+import pl.bfscode.perfectfishing.lite.LfishExpansion;
+import pl.bfscode.perfectfishing.lite.LiteFishConverter;
+import pl.bfscode.perfectfishing.lite.LiteFishImporter;
+import pl.bfscode.perfectfishing.lite.LiteFishing;
+import pl.bfscode.perfectfishing.util.Tasks;
 
 import java.io.File;
 import java.io.IOException;
@@ -29,7 +38,6 @@ import java.util.Map;
 import java.util.Random;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
-import java.util.function.Consumer;
 
 public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
 
@@ -88,14 +96,40 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
     private long exAlertCooldownMs;
     private int exSpamThreshold;
 
+    private EmfBridge emf;
+    private AnglerData anglers;
+    private LiteFishConverter converter;
+    private LiteFishing lite;
+    private ScheduledTask anglerSaveTask;
+
     @Override
     public void onEnable() {
         saveDefaultConfig();
+        // Starsze configi (1.2.x) dostaja nowe sekcje 1.3.0 (tryb litefish, lawa, poziomy, konwersja).
+        getConfig().options().copyDefaults(true);
+        saveConfig();
         loadStats();
         loadSettings();
+        emf = new EmfBridge(getLogger());
+        anglers = new AnglerData(new File(getDataFolder(), "wedkarze.yml"), getLogger());
+        anglers.load();
+        converter = new LiteFishConverter(this, emf);
+        converter.load(getConfig().getConfigurationSection("konwersja"));
+        lite = new LiteFishing(this, emf, anglers, converter);
+        lite.load(getConfig());
         Bukkit.getPluginManager().registerEvents(this, this);
+        Bukkit.getPluginManager().registerEvents(lite, this);
+        Bukkit.getPluginManager().registerEvents(converter, this);
+        org.bukkit.command.PluginCommand lfish = getCommand("lfish");
+        if (lfish != null) {
+            LfishCommand cmd = new LfishCommand(lite);
+            lfish.setExecutor(cmd);
+            lfish.setTabCompleter(cmd);
+        }
+        anglerSaveTask = Tasks.asyncTimer(this, this::saveAnglersIfDirty, 60L, 60L);
         registerPlaceholders();
-        getLogger().info("PerfectFishing enabled.");
+        getLogger().info("PerfectFishing enabled (tryb minigry: " + (liteMode() ? "litefish" : "classic")
+                + ", wedkarzy: " + anglers.size() + ", mapa LiteFish: " + converter.mapping().size() + ").");
     }
 
     @Override
@@ -105,28 +139,169 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
         blockedCatches.clear();
         detectors.clear();
         saveStats();
+        if (lite != null) {
+            lite.shutdown();
+        }
+        Tasks.cancel(anglerSaveTask);
+        if (anglers != null) {
+            anglers.save(anglers.snapshotYaml());
+        }
+    }
+
+    private void saveAnglersIfDirty() {
+        if (anglers.isDirty()) {
+            anglers.save(anglers.snapshotYaml());
+        }
+    }
+
+    private boolean liteMode() {
+        return lite != null && lite.isEnabled();
+    }
+
+    /** Klik w minigrze LiteFish - do wykrywania makr (reakcja od wejscia znacznika na cel, -1 = pudlo). */
+    public void feedMinigameClick(Player player, long reactionMs, boolean hit) {
+        if (reactionMs >= 0) {
+            feedDetector(player, reactionMs, hit);
+        }
+    }
+
+    public void recordMinigameResult(UUID playerId, boolean success) {
+        if (success) {
+            recordSuccess(playerId);
+        } else {
+            recordFail(playerId);
+        }
     }
 
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+        if (args.length >= 1 && !sender.hasPermission("perfectfishing.admin")) {
+            sender.sendMessage(ChatColor.RED + "Brak permisji.");
+            return true;
+        }
         if (args.length == 1 && args[0].equalsIgnoreCase("reload")) {
-            if (!sender.hasPermission("perfectfishing.admin")) {
-                sender.sendMessage(ChatColor.RED + "Brak permisji.");
-                return true;
-            }
             reloadConfig();
             loadSettings();
+            converter.load(getConfig().getConfigurationSection("konwersja"));
+            lite.load(getConfig());
             sender.sendMessage(ChatColor.GREEN + "PerfectFishing przeladowany.");
             return true;
         }
+        if (args.length >= 1 && args[0].equalsIgnoreCase("konwertuj")) {
+            return commandConvert(sender, label, args);
+        }
+        if (args.length >= 1 && args[0].equalsIgnoreCase("konwertuj-blok")) {
+            return commandConvertBlock(sender, label, args);
+        }
+        if (args.length >= 1 && args[0].equalsIgnoreCase("import-litefish")) {
+            return commandImport(sender, args);
+        }
 
         sender.sendMessage(ChatColor.YELLOW + "/" + label + " reload");
+        sender.sendMessage(ChatColor.YELLOW + "/" + label + " konwertuj <gracz|all-online>" + ChatColor.GRAY + " - ryby LiteFish -> EvenMoreFish");
+        sender.sendMessage(ChatColor.YELLOW + "/" + label + " konwertuj-blok <swiat> <x> <y> <z>" + ChatColor.GRAY + " - pojemnik na mapie");
+        sender.sendMessage(ChatColor.YELLOW + "/" + label + " import-litefish [katalog]" + ChatColor.GRAY + " - statystyki i poziomy z LiteFish");
+        return true;
+    }
+
+    private boolean commandConvert(CommandSender sender, String label, String[] args) {
+        if (args.length < 2) {
+            sender.sendMessage(ChatColor.YELLOW + "/" + label + " konwertuj <gracz|all-online>");
+            return true;
+        }
+        if (!emf.isAvailable()) {
+            sender.sendMessage(ChatColor.RED + "EvenMoreFish nie jest wlaczony - nie ma na co konwertowac.");
+            return true;
+        }
+        java.util.List<Player> targets = new java.util.ArrayList<>();
+        if (args[1].equalsIgnoreCase("all-online")) {
+            targets.addAll(Bukkit.getOnlinePlayers());
+        } else {
+            Player p = Bukkit.getPlayerExact(args[1]);
+            if (p == null) {
+                sender.sendMessage(ChatColor.RED + "Gracz " + args[1] + " nie jest online (offline skonwertuje sie przy wejsciu).");
+                return true;
+            }
+            targets.add(p);
+        }
+        for (Player p : targets) {
+            Tasks.entity(this, p, () -> {
+                int n = converter.convertPlayer(p, "komenda");
+                if (n == 0) {
+                    getLogger().info("Konwersja LiteFish -> EMF: " + p.getName() + " (komenda): 0 szt.");
+                }
+                sender.sendMessage(ChatColor.GREEN + "Konwersja " + p.getName() + ": " + n + " szt.");
+            });
+        }
+        sender.sendMessage(ChatColor.GREEN + "Zlecono konwersje dla " + targets.size()
+                + " graczy (wynik w logu i plugins/PerfectFishing/konwersja.log).");
+        return true;
+    }
+
+    /** Pojemnik na mapie (skrzynia, beczka, shulker...) - /pfish konwertuj-blok <swiat> <x> <y> <z>. */
+    private boolean commandConvertBlock(CommandSender sender, String label, String[] args) {
+        if (args.length < 5) {
+            sender.sendMessage(ChatColor.YELLOW + "/" + label + " konwertuj-blok <swiat> <x> <y> <z>");
+            return true;
+        }
+        org.bukkit.World world = Bukkit.getWorld(args[1]);
+        if (world == null) {
+            sender.sendMessage(ChatColor.RED + "Nie ma swiata " + args[1]);
+            return true;
+        }
+        int x;
+        int y;
+        int z;
+        try {
+            x = Integer.parseInt(args[2]);
+            y = Integer.parseInt(args[3]);
+            z = Integer.parseInt(args[4]);
+        } catch (NumberFormatException e) {
+            sender.sendMessage(ChatColor.RED + "Zle wspolrzedne.");
+            return true;
+        }
+        org.bukkit.Location loc = new org.bukkit.Location(world, x, y, z);
+        Tasks.region(this, loc, () -> {
+            String where = "blok " + world.getName() + " " + x + " " + y + " " + z;
+            if (!(loc.getBlock().getState() instanceof org.bukkit.block.Container container)) {
+                getLogger().info("Konwersja " + where + ": to nie jest pojemnik.");
+                return;
+            }
+            int n = converter.convertInventory(container.getInventory());
+            converter.report(sender.getName(), where, n);
+        });
+        sender.sendMessage(ChatColor.GREEN + "Zlecono konwersje bloku (wynik w logu).");
+        return true;
+    }
+
+    private boolean commandImport(CommandSender sender, String[] args) {
+        File dir = args.length >= 2 ? new File(args[1])
+                : new File(getDataFolder().getParentFile(), "LiteFish/data/players");
+        if (!dir.isDirectory()) {
+            sender.sendMessage(ChatColor.RED + "Brak katalogu " + dir.getPath());
+            return true;
+        }
+        sender.sendMessage(ChatColor.YELLOW + "Import LiteFish z " + dir.getPath() + " ruszyl w tle (wynik w logu).");
+        LiteFishImporter importer = new LiteFishImporter(anglers, converter.mapping(), lite.levels(), getLogger());
+        Tasks.async(this, () -> {
+            LiteFishImporter.Result r = importer.run(dir, msg -> getLogger().info(msg));
+            anglers.save(anglers.snapshotYaml());
+            String msg = "Import LiteFish zakonczony: plikow " + r.files + ", zaimportowano " + r.imported
+                    + " graczy (zlowione razem " + r.caught + "), pustych pominieto " + r.skippedEmpty
+                    + ", bledow " + r.errors + ", " + r.millis + " ms.";
+            getLogger().info(msg);
+            if (sender instanceof Player p) {
+                Tasks.entity(this, p, () -> p.sendMessage(ChatColor.GREEN + msg));
+            } else {
+                sender.sendMessage(msg);
+            }
+        });
         return true;
     }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void onFishBite(PlayerFishEvent event) {
-        if (!enabled || event.getState() != PlayerFishEvent.State.BITE) {
+        if (!enabled || liteMode() || event.getState() != PlayerFishEvent.State.BITE) {
             return;
         }
 
@@ -171,7 +346,7 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
 
     @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = false)
     public void onFishCatch(PlayerFishEvent event) {
-        if (!enabled || event.getState() != PlayerFishEvent.State.CAUGHT_FISH) {
+        if (!enabled || liteMode() || event.getState() != PlayerFishEvent.State.CAUGHT_FISH) {
             return;
         }
 
@@ -211,7 +386,7 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void onNonCatchReel(PlayerFishEvent event) {
-        if (!enabled) {
+        if (!enabled || liteMode()) {
             return;
         }
         PlayerFishEvent.State state = event.getState();
@@ -336,24 +511,9 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
     }
 
     private TaskHandle scheduleRepeating(Player player, Runnable runnable, long delayTicks, long periodTicks) {
-        try {
-            Object scheduler = player.getClass().getMethod("getScheduler").invoke(player);
-            Object task = scheduler.getClass()
-                    .getMethod("runAtFixedRate", Plugin.class, Consumer.class, Runnable.class, long.class, long.class)
-                    .invoke(scheduler, this, (Consumer<Object>) ignored -> runnable.run(), (Runnable) () -> {
-                    }, delayTicks, periodTicks);
-            return () -> {
-                try {
-                    task.getClass().getMethod("cancel").invoke(task);
-                } catch (ReflectiveOperationException exception) {
-                    getLogger().warning("Could not cancel Folia task: " + exception.getMessage());
-                }
-            };
-        } catch (ReflectiveOperationException ignored) {
-            org.bukkit.scheduler.BukkitTask task = Bukkit.getScheduler()
-                    .runTaskTimer(this, runnable, delayTicks, periodTicks);
-            return task::cancel;
-        }
+        io.papermc.paper.threadedregions.scheduler.ScheduledTask task =
+                Tasks.entityTimer(this, player, ignored -> runnable.run(), null, delayTicks, periodTicks);
+        return () -> Tasks.cancel(task);
     }
 
     private String color(String text) {
@@ -596,15 +756,8 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
         });
     }
 
-    private void runAsync(Runnable runnable) {
-        try {
-            Object scheduler = Bukkit.class.getMethod("getAsyncScheduler").invoke(null);
-            scheduler.getClass()
-                    .getMethod("runNow", Plugin.class, Consumer.class)
-                    .invoke(scheduler, this, (Consumer<Object>) ignored -> runnable.run());
-        } catch (ReflectiveOperationException ignored) {
-            Bukkit.getScheduler().runTaskAsynchronously(this, runnable);
-        }
+    void runAsync(Runnable runnable) {
+        Tasks.async(this, runnable);
     }
 
     private void fireAlert(Player player, String reason, double successRate, double stddev) {
@@ -633,15 +786,8 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
         });
     }
 
-    private void runGlobal(Runnable runnable) {
-        try {
-            Object scheduler = Bukkit.class.getMethod("getGlobalRegionScheduler").invoke(null);
-            scheduler.getClass()
-                    .getMethod("run", Plugin.class, Consumer.class)
-                    .invoke(scheduler, this, (Consumer<Object>) ignored -> runnable.run());
-        } catch (ReflectiveOperationException ignored) {
-            Bukkit.getScheduler().runTask(this, runnable);
-        }
+    void runGlobal(Runnable runnable) {
+        Tasks.global(this, runnable);
     }
 
     private void recordFlag(UUID playerId) {
@@ -737,7 +883,7 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
      * fishing toggled off (/emf toggle). When EMF is absent this is always
      * false, so the minigame runs for everyone as before.
      */
-    private boolean isEmfFishingDisabled(Player player) {
+    public boolean isEmfFishingDisabled(Player player) {
         NamespacedKey key = resolveEmfToggleKey();
         if (key == null) {
             return false;
@@ -764,6 +910,11 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
             return;
         }
         new PerfectFishingExpansion().register();
+        String lfId = getConfig().getString("placeholders-lfish", "lfish");
+        if (lfId != null && !lfId.isBlank() && !lfId.equalsIgnoreCase("false")) {
+            new LfishExpansion(lite, lfId, getDescription().getVersion()).register();
+            getLogger().info("Placeholdery zgodne z LiteFish: %" + lfId + "_...%");
+        }
         getLogger().info("PlaceholderAPI placeholders registered.");
     }
 
@@ -894,6 +1045,8 @@ public final class PerfectFishingPlugin extends JavaPlugin implements Listener {
                     Detector detector = detectors.get(player.getUniqueId());
                     yield String.valueOf(detector != null && detector.flagged);
                 }
+                case "level", "level_name", "level_exp", "level_need", "caught", "max_weight" ->
+                        new LfishExpansion(lite, "perfectfishing", "").onRequest(player, params);
                 case "etf_toggle", "emf_toggle" -> {
                     // true = EMF custom fishing ON (minigame runs for the player),
                     // false = toggled off. Empty for offline players (PDC read

@@ -1,0 +1,147 @@
+# Wygenerowane z LiteFish: configs/categories/water/Caves.yml (Jaskinie)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: jaskinie
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#96DE23>{name}
+item:
+  material: moss_block
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - DRIPSTONE_CAVES
+  - LUSH_CAVES
+fish:
+  bujna_jaskiniowka:
+    displayname: Bujna Jaskiniówka
+    item:
+      material: salmon
+    weight: 13.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 1.16
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>1.16$ <gray>za 1 kg'
+  swiecaca_kroplinka:
+    displayname: Świecąca Kroplinka
+    item:
+      material: cod
+    weight: 22.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.03
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>1.03$ <gray>za 1 kg'
+  bujna_gupika:
+    displayname: Bujna Gupika
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 1.39
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>1.39$ <gray>za 1 kg'
+  naciekowa_rozdymka:
+    displayname: Naciekowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 1.61
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>1.61$ <gray>za 1 kg'
+  krysztalowa_przejrzystka:
+    displayname: Kryształowa Przejrzystka
+    item:
+      material: salmon
+    weight: 9.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 1.28
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>1.28$ <gray>za 1 kg'
+  swietlisty_dorsz_stalaktytowy:
+    displayname: Świetlisty Dorsz Stalaktytowy
+    item:
+      material: cod
+    weight: 11.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.21
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>1.21$ <gray>za 1 kg'
+  promienna_gupika:
+    displayname: Promienna Gupika
+    item:
+      material: tropical_fish
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 1.03
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>1.03$ <gray>za 1 kg'
+  kapilisciowa_rozdymka:
+    displayname: Kapiliściowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 1.85
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>1.85$ <gray>za 1 kg'
+  bujna_lazurytowka:
+    displayname: Bujna Lazurytówka
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 1.51
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>1.51$ <gray>za 1 kg'
+  naciekowy_poszukiwacz:
+    displayname: Naciekowy Poszukiwacz
+    item:
+      material: cod
+    weight: 8.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.32
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>1.32$ <gray>za 1 kg'

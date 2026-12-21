@@ -4,10 +4,36 @@ PerfectFishing adds a timing minigame to vanilla/EvenMoreFish fishing.
 
 When a fish bites, players see a moving title/subtitle bar. They must reel in while the marker is inside the green zone. A perfect hit lets the catch continue; a miss cancels the catch.
 
+## Tryb LiteFish (1.3.0)
+
+Od 1.3.0 domyślny tryb to `minigame-mode: litefish` — łowienie działa jak w LiteFish 5.10.17
+(który nie działa na Folii/CanvasMC), a ryby daje EvenMoreFish:
+
+- minigra jak hookBar LiteFish: linia 10 kropek w tytule, znacznik odbija się od brzegów,
+  trzeba kilka razy zaciąć na czerwonej kropce; pudło zabiera życie (🎣), postęp w podtytule,
+- łowienie w lawie (EvenMoreFish na Folii go nie ma): spławik pływa, „ryba” z cząsteczek podpływa,
+  łup 80/15/5 jak w LiteFish (`lava-fishing` w config.yml),
+- poziomy wędkarza (Ranga D … SS), exp za ryby jak w LiteFish (`levels`, `litefish-mapa.yml`),
+- podsumowanie połowu nad spławikiem, statystyki w `wedkarze.yml`,
+- placeholdery zgodne z LiteFish `%lfish_...%` (Topper, hologramy bez zmian),
+- `/lfish` i `/fish`: `sell`, `sellall`, `catalog`, `top`, `poziom` (przekierowanie do `/emf`),
+- konwersja ryb LiteFish w ekwipunkach na ryby EMF i import statystyk/poziomów.
+
+Konfiguracja EvenMoreFish 2.6.0 odwzorowująca ryby LiteFish leży w `emf-config/`
+(wgrywa się ją do `plugins/EvenMoreFish/`). Mapa funkcji: `docs/LITEFISH-MAPA.md`.
+`minigame-mode: classic` przywraca stary pasek PerfectFishing (opis niżej).
+
+Jary: `PerfectFishing-<wersja>.jar` (Paper) i `PerfectFishing-<wersja>-folia.jar` (Folia/CanvasMC).
+
 ## Commands
 
 - `/perfectfishing reload`
 - `/pfish reload`
+- `/pfish konwertuj <gracz|all-online>` — ryby LiteFish → EMF (wynik w logu i `konwersja.log`)
+- `/pfish konwertuj-blok <świat> <x> <y> <z>` — pojemnik na mapie (skrzynie i tak konwertują się przy otwarciu)
+- `/pfish import-litefish [katalog]` — statystyki i poziomy z `plugins/LiteFish/data/players`
+  (można powtarzać, nie dubluje)
+- `/lfish sell|sellall|catalog|top|poziom` (alias `/fish`)
 
 ## PlaceholderAPI
 
@@ -20,6 +46,8 @@ When a fish bites, players see a moving title/subtitle bar. They must reel in wh
 - `%perfectfishing_flags%` — how many times the player has been flagged as suspicious
 - `%perfectfishing_suspicious%` — `true`/`false`, whether the player is currently flagged
 - `%perfectfishing_exploit_attempts%` — how many times the player tried to exploit the fishing minigame
+- `%perfectfishing_level%`, `%perfectfishing_level_name%`, `%perfectfishing_level_exp%`, `%perfectfishing_level_need%`, `%perfectfishing_caught%`, `%perfectfishing_max_weight%`
+- `%lfish_caught%`, `%lfish_failed%`, `%lfish_level%`, `%lfish_level_name%`, `%lfish_level_exp%`, `%lfish_level_need%`, `%lfish_max_weight%`, `%lfish_max_weight_<N>_name|fishname|weight%`, `%lfish_max_catch_<N>_name|amount%` — zgodne z LiteFish (`placeholders-lfish` w config.yml)
 - `%perfectfishing_etf_toggle%` — `true`/`false`, whether the player has EvenMoreFish custom fishing toggled on (i.e. the minigame runs for them); empty for offline players. `%perfectfishing_emf_toggle%` is an alias.
 
 ## EvenMoreFish toggle
@@ -43,4 +71,4 @@ Detected attempts are written to `plugins/PerfectFishing/exploity.log`, announce
 
 ## Release Automation
 
-Every push to `main` that changes code, resources, `pom.xml`, or the release workflow builds the plugin and creates a GitHub release with the compiled JAR.
+Every push to `main` that changes code, resources, `pom.xml`, or the release workflow builds the plugin and creates a GitHub release with the compiled JAR (`auto-N`, Latest) and a second release `auto-N-folia` with the Folia jar (`scripts/folia-jar.sh`, not Latest).

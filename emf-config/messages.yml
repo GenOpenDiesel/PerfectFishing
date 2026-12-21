@@ -1,0 +1,185 @@
+# Wiadomosci EvenMoreFish po polsku (BFSMC). Dlugosc ryby EMF = waga w kg (jak w LiteFish).
+# Kopiowac jako plugins/EvenMoreFish/messages.yml
+prefix-regular: '<#FF8C26>[Ryby] <gray>'
+prefix-admin: '<#FF5555>[Ryby] <gray>'
+prefix-error: '<#FF5555>[Ryby] <gray>'
+fish-caught: '<gray>Złowiłeś <white>{fish} <gray>(<#FF945A>{length} kg<gray>)'
+lengthless-fish-caught: '<gray>Złowiłeś <white>{fish}'
+fish-hunted: <white><b>{player}</b> upolował {length} kg <b>{rarity}</b> {fish}!
+lengthless-fish-hunted: <white><b>{player}</b> upolował <b>{rarity}</b> {fish}!
+no-permission: <red>Nie masz uprawnień do wykonania tej komendy.
+contest-start: <white>Rozpoczął się konkurs wędkarski o {type}.
+contest-end: <white>Konkurs wędkarski się zakończył.
+contest-join: <white>Trwa konkurs wędkarski o {type}.
+new-first: '<white>{player} jest teraz #1'
+action-bar-message: true
+action-bar-types:
+- MOST_FISH
+competition-types:
+  most: najwięcej ryb
+  largest: najcięższą rybę
+  largest-total: największą łączną wagę ryb
+  shortest: najlżejszą rybę
+  shortest-total: najmniejszą łączną wagę ryb
+  specific: '{amount} <b>{rarity}</b> {fish}'
+  specific-rarity: '{amount} <b>{rarity}</b> ryb'
+bossbar:
+  layout: '{prefix}{time-formatted} {remaining}'
+  remaining: pozostało
+duration:
+  day: <white>{day}d
+  hour: <white>{hour}h
+  minute: <white>{minute}m
+  second: <white>{second}s
+fish-lore:
+- '{fisherman_lore}'
+- '{length_lore}'
+- ''
+- '{fish_lore}'
+- <b>{rarity}
+fisherman-lore:
+- '<white>Wędkarz: <#50C9FF>{player}'
+length-lore:
+- '<white>Waga: <#FF945A>{length} kg'
+leaderboard:
+  largest-fish: <white>#{position} | {player} (<b>{rarity}</b> {fish}, {length} kg)
+  largest-total: <white>#{position} | {player} <white>({amount} kg<white>)
+  most-fish: <white>#{position} | {player} <white>({amount} <white>ryb)
+  shortest-fish: <white>#{position} | {player} <white>(<b>{rarity}</b> {fish}<white>, {length} kg<white>)
+  shortest-total: <white>#{position} | {player} <white>({amount} kg<white>)
+  single-winner: <white>{player} wygrał konkurs o {type}. Gratulacje!
+  total-players: <white>W rankingu znajduje się łącznie {amount} gracz(y).
+  leaderboard-count: 5
+  no-winners: <white>Nie ustanowiono żadnych rekordów wędkarskich.
+  no-record: <white>Nie złowiłeś żadnej ryby.
+invalid-type: <white>To nie jest prawidłowy typ konkursu. Kliknij <click:open_url:'https://evenmorefish.github.io/EvenMoreFish/docs/features/competitions/types'><u>tutaj</u></click>, aby zobaczyć dostępne typy.
+not-enough-players: <white>Jest zbyt mało graczy online, aby rozpocząć zaplanowany konkurs wędkarski.
+time-alert: <white>Pozostało {time_formatted} do końca konkursu o {type}
+fish-sale: <white>Sprzedałeś <green>{amount} <white>ryb za <green>{sell-price}<white>.
+fish-sale-failed: <white>Sprzedaż się nie udała, ryby zostały u ciebie. Jeśli zmieniło się saldo, zgłoś to administracji.
+no-sellable-fish: <white>Nie masz nic do sprzedania!
+help-format: '[noPrefix]<aqua>{command} <yellow>- <white>{description}'
+help-general:
+  title: '[noPrefix]<gradient:#f1ffed:#73ff6b><st>         </st> <b><gradient:#E6F9FF:#8FD9FB>EvenMoreFish </b><st><gradient:#73ff6b:#f1ffed>         '
+  top: '[noPrefix]Wyświetla ranking trwającego konkursu.'
+  help: '[noPrefix]Wyświetla tę stronę.'
+  shop: '[noPrefix]Otwiera sklep, w którym możesz sprzedać swoje ryby.'
+  toggle: '[noPrefix]Przełącza różne funkcje pluginu.'
+  gui: '[noPrefix]Otwiera główne menu GUI.'
+  admin: '[noPrefix]Strona pomocy komend administracyjnych.'
+  sellall: '[noPrefix]Sprzedaje wszystkie ryby z twojego ekwipunku.'
+  next: '[noPrefix]Pokazuje, kiedy rozpocznie się następny konkurs.'
+  applybaits: '[noPrefix]Nakłada przynęty na twoją wędkę.'
+  journal: '[noPrefix]Wyświetla dziennik złowionych ryb i ich statystyki.'
+help-list:
+  fish: '[noPrefix]Wyświetla wszystkie ryby o danej rzadkości.'
+  rarities: '[noPrefix]Wyświetla wszystkie rzadkości.'
+help-competition:
+  start: '[noPrefix]Rozpoczyna skonfigurowany konkurs.'
+  end: '[noPrefix]Kończy obecny konkurs.'
+  test: '[noPrefix]Pozwala przetestować konkurs wybranego typu.'
+  extend: '[noPrefix]Przedłuża aktywny konkurs o wybrany czas.'
+help-admin:
+  bait: '[noPrefix]Daje przynęty graczowi.'
+  competition: '[noPrefix]Rozpoczyna lub zatrzymuje konkurs.'
+  clearbaits: '[noPrefix]Usuwa wszystkie nałożone przynęty z wędki.'
+  fish: '[noPrefix]Daje rybę graczowi.'
+  nbt-rod: '[noPrefix]Daje graczowi specjalną wędkę NBT wymaganą do łowienia ryb EMF.'
+  custom-rod: '[noPrefix]Daje graczowi niestandardową wędkę.'
+  reload: '[noPrefix]Przeładowuje pliki konfiguracyjne pluginu.'
+  migrate: '[noPrefix]Migruje bazę danych z Legacy (V2) do V3.'
+  addons: '[noPrefix]Wyświetla wszystkie dodatki.'
+  version: '[noPrefix]Wyświetla informacje o pluginie.'
+  rawitem: '[noPrefix]Wyświetla przedmiot w twojej głównej ręce jako surowe NBT.'
+  database: '[noPrefix]Zarządza bazą danych pluginu.'
+no-player-in-place: <white>Zacznij łowić, aby zająć to miejsce
+no-fish-in-place: <white>Zacznij łowić, aby zająć to miejsce
+no-size-in-place: <white>Zacznij łowić, aby zająć to miejsce
+no-competition-running: <white>Obecnie nie trwa żaden konkurs.
+no-competition-running-fish: <white>Obecnie nie trwa żaden konkurs.
+no-competition-running-size: <white>Obecnie nie trwa żaden konkurs.
+no-competitions-scheduled: <white>Nie zaplanowano żadnych konkursów.
+competition-time-extended: <white>Aktywny konkurs został przedłużony o {duration}!
+custom-fishing-enabled: <green>Włączone
+custom-fishing-disabled: <red>Wyłączone
+emf-competition-fish-format: <white>{length} kg <b>{rarity}</b> {fish}
+emf-lengthless-fish-format: <white><b>{rarity}</b> {fish}
+emf-most-fish-format: <white>{amount} ryb
+emf-size-during-most-fish: N/A
+emf-time-remaining:
+  inactive: '<white>Czas do następnego konkursu: {days}d, {hours}h, {minutes}m.'
+  active: '<white>Czas pozostały w konkursie: {time-left}'
+max-baits-reached: <white>Osiągnąłeś maksymalną liczbę unikalnych przynęt dla tej wędki.
+max-bait-reached: <white>Osiągnąłeś maksymalną liczbę {bait} <white>na tej wędce.
+bait-catch: <white><b>{player}</b> złowił przynętę <b>{bait}</b>!
+bait-use: <white>Zużyłeś jedną z przynęt <b>{bait}</b> na twojej wędce.
+bait-survival-limited: <white>Musisz być w <u>trybie przetrwania lub przygody</u>, aby nakładać przynęty na wędki.
+bait-rod-protection: <white>Ochroniono twoją wędkę z przynętą. Jeśli próbujesz ją naprawić, umieść ją zamiast tego w pierwszym slocie.
+bait-invalid-rod: <white>Nie możesz nałożyć przynęty na tę wędkę!
+bait-purchased: <white>Kupiłeś {amount}x {bait} za {price}.
+bait-confirm-purchase: <white>Kliknij ponownie w ciągu 5 sekund, aby potwierdzić zakup przynęty.
+bait-cannot-afford: <white>Nie stać cię na zakup tej przynęty. Potrzebujesz {price}.
+bait-not-for-sale: <white>Ta przynęta nie jest na sprzedaż.
+toggle:
+  fishing:
+    no-permission: <white>Nie możesz przełączać niestandardowych ryb.
+    off: <white>Nie będziesz już łowić niestandardowych ryb.
+    on: <white>Będziesz teraz łowić niestandardowe ryby.
+  bossbar:
+    no-permission: <white>Nie możesz przełączać bossbarów konkursów.
+    off: <white>Nie będziesz już widzieć bossbarów konkursów.
+    on: <white>Będziesz teraz widzieć bossbary konkursów.
+  catch-message:
+    no-permission: <white>Nie możesz przełączać wiadomości o połowie.
+    off: <white>Nie będziesz już widzieć wiadomości o połowie.
+    on: <white>Będziesz teraz widzieć wiadomości o połowie.
+admin:
+  open-fish-shop: <white>Otwarto sklep dla gracza {player}.
+  given-player-fish: <white>Dałeś graczowi {player} {fish}.
+  given-player-bait: <white>Dałeś graczowi {player} {bait}.
+  no-bait-specified: <white>Musisz podać nazwę przynęty.
+  must-be-holding-rod: <white>Musisz trzymać wędkę, aby wykonać tę komendę.
+  all-baits-cleared: <white>Usunąłeś wszystkie {amount} przynęt ze swojej wędki.
+  no-baits-on-rod: <white>Ta wędka nie ma nałożonych żadnych przynęt.
+  economy-disabled: <white>Funkcje ekonomiczne EvenMoreFish są wyłączone.
+  player-not-found: <white>Nie znaleziono gracza {player}.
+  number-format-error: <white>{amount} nie jest prawidłową liczbą.
+  number-range-error: <white>{amount} nie jest liczbą z zakresu 1-64.
+  cannot-run-on-console: <white>Tej komendy nie można uruchomić z konsoli.
+  competition-already-running: <white>Konkurs już trwa.
+  competition-type-invalid: <white>To nie jest prawidłowy typ konkursu. Kliknij <click:open_url:'https://evenmorefish.github.io/EvenMoreFish/docs/features/competitions/types'><u>tutaj</u></click>, aby zobaczyć dostępne typy.
+  competition-id-invalid: <white>To nie jest prawidłowe id konkursu.
+  custom-rod-given: <white>Dałeś graczowi {player} niestandardową wędkę.
+  update-available: '<white>Dostępna jest aktualizacja: https://modrinth.com/plugin/evenmorefish/versions?l=paper'
+  reload: <white>Pomyślnie przeładowano plugin.
+  list-addons: '<white>Zarejestrowane {addon-type}: '
+rarity-invalid: <white>To nie jest prawidłowa rzadkość!
+journal-disabled: <white>Dziennik wędkarski jest niedostępny. Włącz bazę danych pluginu.
+reward:
+  catch-up: <white>Otrzymałeś nagrody, gdy byłeś offline. Dostarczamy je teraz.
+bait:
+  rod-lore:
+  - <white>
+  - '<gray>Sloty przynęt: <yellow>({current_baits}/{max_baits})'
+  - <white>
+  - '{baits}'
+  - <white>
+  bait-lore:
+  - <white>
+  - 'Zwiększa szansę na złowienie:'
+  - '{boosts}'
+  - '{lore}'
+  - <white>
+  - <#dadada>Upuść na wędkę, aby nałożyć,
+  - <#dadada>lub przytrzymaj <u>SHIFT</u>, aby nałożyć wszystkie.
+  - <white>
+  baits: <gold>► {amount} {bait}
+  boosts-rarity: ► <white>1 Rzadkość
+  boosts-rarities: ► <white>{amount} Rzadkości
+  boosts-fish: ► <white>{amount} Ryb
+  unused-slot: <gray>► ? <i>Wolny Slot
+exploits:
+  afk-fishing:
+    detected: "<white>W tym miejscu nie ma już ryb. Przesuń spławik o co najmniej {range} bloki."
+    blocked: "<white>W tym miejscu nie ma już ryb. Przesuń spławik o co najmniej {range} bloki."
+version: 15

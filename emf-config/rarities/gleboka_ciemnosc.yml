@@ -1,0 +1,146 @@
+# Wygenerowane z LiteFish: configs/categories/water/Deep Dark.yml (Głęboka Ciemność)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: gleboka_ciemnosc
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#3712A8>{name}
+item:
+  material: sculk
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - DEEP_DARK
+fish:
+  otchlanna_cieniowka:
+    displayname: Otchłanna Cieniówka
+    item:
+      material: salmon
+    weight: 13.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 2.3
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>2.3$ <gray>za 1 kg'
+  mrocznica:
+    displayname: Mrocznica
+    item:
+      material: cod
+    weight: 22.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 2.12
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>2.12$ <gray>za 1 kg'
+  gupika_wiecznej_otchlani:
+    displayname: Gupika Wiecznej Otchłani
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 2.57
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>2.57$ <gray>za 1 kg'
+  pociemniala_rozdymka:
+    displayname: Pociemniała Rozdymka
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 2.89
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>2.89$ <gray>za 1 kg'
+  cienisty_losos:
+    displayname: Cienisty Łosoś
+    item:
+      material: salmon
+    weight: 9.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 2.45
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>2.45$ <gray>za 1 kg'
+  zmierzchowy_dorsz:
+    displayname: Zmierzchowy Dorsz
+    item:
+      material: cod
+    weight: 11.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 2.34
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>2.34$ <gray>za 1 kg'
+  spowita_gupika:
+    displayname: Spowita Gupika
+    item:
+      material: tropical_fish
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 2.12
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>2.12$ <gray>za 1 kg'
+  hebanowa_rozdymka:
+    displayname: Hebanowa Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 3.19
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>3.19$ <gray>za 1 kg'
+  nocna_cieniopletwa:
+    displayname: Nocna Cieniopłetwa
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 2.72
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>2.72$ <gray>za 1 kg'
+  dorsz_zagadki_otchlani:
+    displayname: Dorsz Zagadki Otchłani
+    item:
+      material: cod
+    weight: 8.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 2.48
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>2.48$ <gray>za 1 kg'

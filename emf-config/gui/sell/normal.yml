@@ -1,0 +1,53 @@
+# Configuration for the normal Sell GUI, shown when /emf shop is used, before clicking a sell button.
+
+title: <#006F86>Sprzedaż ryb
+layout:
+  - "iiiiiiiii"
+  - "iiiiiiiii"
+  - "iiiiiiiii"
+  - "   s a   "
+filler: light_blue_stained_glass_pane
+# The character to use for the slots where players can place fish.
+deposit-character: i
+
+sell-item:
+  item:
+    material: GOLD_INGOT
+    displayname: <bold><gold>Sprzedaj
+    lore:
+      - <dark_gray>Sklep rybny
+      - ''
+      - <gray>Wartość » <yellow>{sell-price}
+      - ''
+      - <gray>Kliknij, aby sprzedać wszystkie
+      - <gray>ryby włożone do tego menu.
+      - ''
+      - <yellow>» (LPM) sprzedaj ryby.
+      - <gray>» (PPM) anuluj.
+  character: s
+  click-action:
+    left: sell-shop
+    right: full-exit
+
+sell-all-item:
+  item:
+    material: COD_BUCKET
+    displayname: <bold><gold>Sprzedaj wszystko
+    lore:
+      - <dark_gray>Ekwipunek
+      - ''
+      - <gray>Wartość » <yellow>{sell-all-price}
+      - ''
+      - <gray>Kliknij, aby sprzedać wszystkie
+      - <gray>ryby z ekwipunku.
+      - ''
+      - <yellow>» (LPM) sprzedaj ryby.
+      - <gray>» (PPM) anuluj.
+  character: a
+  click-action:
+    left: sell-inventory
+    right: full-exit
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

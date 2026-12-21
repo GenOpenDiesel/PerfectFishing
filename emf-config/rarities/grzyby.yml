@@ -1,0 +1,146 @@
+# Wygenerowane z LiteFish: configs/categories/water/Mushroom.yml (Grzybowe Pola)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: grzyby
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#7F82BB>{name}
+item:
+  material: mycelium
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - MUSHROOM_FIELDS
+fish:
+  mistyczna_grzybowka:
+    displayname: Mistyczna Grzybówka
+    item:
+      material: salmon
+    weight: 22.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.88
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>0.88$ <gray>za 1 kg'
+  grzybowy_dorsz:
+    displayname: Grzybowy Dorsz
+    item:
+      material: cod
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.67
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>1.67$ <gray>za 1 kg'
+  zakleta_gupika:
+    displayname: Zaklęta Gupika
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 2.02
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>2.02$ <gray>za 1 kg'
+  upiorna_rozdymka:
+    displayname: Upiorna Rozdymka
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 2.29
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>2.29$ <gray>za 1 kg'
+  swietliste_grzybooko:
+    displayname: Świetliste Grzybooko
+    item:
+      material: salmon
+    weight: 9.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 1.89
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>1.89$ <gray>za 1 kg'
+  blaskokapeluszowy_szczupak:
+    displayname: Blaskokapeluszowy Szczupak
+    item:
+      material: cod
+    weight: 11.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.84
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>1.84$ <gray>za 1 kg'
+  grzybowa_mirazowka:
+    displayname: Grzybowa Mirażówka
+    item:
+      material: tropical_fish
+    weight: 13.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 1.67
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>1.67$ <gray>za 1 kg'
+  mistyczna_rozdymka:
+    displayname: Mistyczna Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 2.56
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>2.56$ <gray>za 1 kg'
+  wrozkowa_kapeluszowka:
+    displayname: Wróżkowa Kapeluszówka
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 2.18
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>2.18$ <gray>za 1 kg'
+  mistyczny_dorsz_grzybni:
+    displayname: Mistyczny Dorsz Grzybni
+    item:
+      material: cod
+    weight: 8.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 1.99
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>1.99$ <gray>za 1 kg'

@@ -1,6 +1,12 @@
 enabled: true
 
-# Procent bran ryby, przy ktorych odpali sie minigierka.
+# Tryb minigry:
+#   litefish = jak LiteFish: w tytule linia kropek, trzeba kilka razy zaciac, gdy znacznik
+#              stoi na czerwonej kropce; pudlo zabiera zycie (ikonki wedki). Ryby daje EvenMoreFish.
+#   classic  = stary pasek PerfectFishing (ponizsze ustawienia chance-percent .. random-target).
+minigame-mode: litefish
+
+# Procent bran ryby, przy ktorych odpali sie minigierka (tryb classic).
 # 35 = mniej wiecej co trzecie branie. 100 = zawsze.
 chance-percent: 35.0
 
@@ -100,3 +106,150 @@ exploit-logging:
 
   # Ile zablokowanych zlowien z rzedu uznajemy juz za spam (SPAM_CATCH).
   spam-threshold: 2
+
+# ---------------------------------------------------------------------------
+# Tryb litefish (minigame-mode: litefish) - odwzorowanie LiteFish 5.10.17.
+# Kolory w formacie MiniMessage (<#RRGGBB>).
+litefish:
+  # Procent bran z minigra (LiteFish: zawsze = 100). Bez minigry ryba wpada od razu.
+  chance-percent: 100
+  # Po ilu sekundach niedokonczona minigra przepada.
+  max-seconds: 30
+  # Woda (LiteFish core/minigames/dot_style.yml).
+  water:
+    size: 10
+    # co ile tickow znacznik przesuwa sie o 1 kropke (LiteFish speed: 5)
+    speed-ticks: 5
+    # zycia gracza (LiteFish health: 2)
+    lives: 2
+    # ile trafien potrzeba (LiteFish: "health" ryby 1-5); zakres losowany
+    target-score: "2-4"
+    visual:
+      target: "<#FF5858>●"
+      hook: "<#2052FF>●"
+      line: "<#96D0FF>●"
+      progress: "<#2052FF>●"
+      progress-empty: "<dark_gray>●"
+      life: "<#2052FF>🎣"
+  # Lawa (LiteFish dot_style_lava.yml). Lup z lawy ma 1 "zycie" ryby, wiec wystarczy 1 trafienie.
+  lava:
+    size: 10
+    speed-ticks: 5
+    lives: 2
+    target-score: "1"
+    visual:
+      target: "<#FF0202>●"
+      hook: "<#FF763A>●"
+      line: "<#A87566>●"
+      progress: "<#E61B9A>●"
+      progress-empty: "<dark_gray>●"
+      life: "<#FF763A>🔥"
+  messages:
+    success-title: ""
+    success-subtitle: ""
+    fail-title: "<#FF5858>Ryba uciekła!"
+    fail-subtitle: "<gray>Zarzuć wędkę jeszcze raz."
+  sounds:
+    success: ENTITY_FISHING_BOBBER_RETRIEVE
+    fail: ITEM_SHIELD_BREAK
+
+# Lowienie w lawie (jak kategoria "Łowienie w Lawie" z LiteFish). EvenMoreFish na Folii
+# wylacza lowienie w lawie, wiec robi to PerfectFishing. Lup to zwykle przedmioty.
+lava-fishing:
+  enabled: true
+  # Pusta lista = wszystkie swiaty.
+  worlds: []
+  # Ile sekund czekania na podplyniecie ryby (LiteFish domyslnie 1-5).
+  wait-seconds: "1-5"
+  # Ile tickow trwa branie (LiteFish 60 = 3 s).
+  bite-ticks: 60
+  catch-message: "<#FF8C26>[Ryby] <gray>Wyłowiłeś z lawy: <white>%amount%x %item%"
+  # chance rzadkosci jak w LiteFish (80/15/5), w rzadkosci przedmioty po rowno (weight: 1).
+  loot:
+    - name: <white>Pospolita
+      chance: 80.0
+      items:
+      - id: GOLD_NUGGET_1
+        material: GOLD_NUGGET
+        amount: 1-14
+        health: 1
+        exp: 0.0
+      - id: QUARTZ_1
+        material: QUARTZ
+        amount: '1'
+        health: 1
+        exp: 0.0
+      - id: RAW_GOLD_1
+        material: RAW_GOLD
+        amount: '1'
+        health: 1
+        exp: 0.0
+    - name: <#FF8000>Legendarna
+      chance: 15.0
+      items:
+      - id: NETHERITE_INGOT_1
+        material: NETHERITE_INGOT
+        amount: '1'
+        health: 1
+        exp: 0.0
+      - id: NETHERITE_SCRAP_1
+        material: NETHERITE_SCRAP
+        amount: 1-5
+        health: 1
+        exp: 0.0
+      - id: NETHERITE_UPGRADE_SMITHING_TEMPLATE_1
+        material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+        amount: '1'
+        health: 1
+        exp: 0.0
+    - name: <#E600FF>Mityczna
+      chance: 5.0
+      items:
+      - id: WITHER_SKELETON_SKULL_1
+        material: WITHER_SKELETON_SKULL
+        amount: '1'
+        health: 1
+        exp: 0.0
+      - id: NETHER_STAR_1
+        material: NETHER_STAR
+        amount: '1'
+        health: 1
+        exp: 0.0
+
+# Poziomy wedkarza (LiteFish configs/levels.yml). need-exp = ile exp na wejscie z poprzedniego poziomu.
+# Exp za rybe jest w litefish-mapa.yml (pole exp, jak w LiteFish), lup z lawy: pole exp w loot.
+levels:
+  enabled: true
+  default-exp: 0
+  level-up-message: "<gray>Gratulacje! Osiągnąłeś %level_name%<gray>!"
+  list:
+    - {name: "<#707173>Ranga D", need-exp: 0, rewards: []}
+    - {name: "<#97ADA5>Ranga C", need-exp: 200, rewards: []}
+    - {name: "<#C5DB6D>Ranga B", need-exp: 500, rewards: []}
+    - {name: "<#EFA216>Ranga A", need-exp: 1000, rewards: []}
+    - {name: "<#44BCC9>Ranga S", need-exp: 2000, rewards: []}
+    - {name: "<#8F5ACB>Ranga SS", need-exp: 5000, rewards: []}
+
+# Podsumowanie polowu nad spławikiem (LiteFish "CATCH SUMMARY").
+catch-summary:
+  enabled: true
+  ticks: 80
+  lines:
+    - "<green>PODSUMOWANIE POŁOWU"
+    - "<gray>Czas: <white>%duration%"
+    - "%name%"
+    - "<white>Waga: <#FF945A>%weight% kg"
+    - "<white>Cena: <#FF945A>%price%$"
+
+# Konwersja ryb LiteFish (PDC litefish:id) na ryby EvenMoreFish wg litefish-mapa.yml
+# (wlasna mapa: plugins/PerfectFishing/litefish-mapa.yml nadpisuje wbudowana).
+konwersja:
+  enabled: true
+  przy-wejsciu: true
+  przy-otwarciu-kontenera: true
+  przy-podniesieniu: true
+  log-do-pliku: true
+
+# Identyfikator placeholderow zgodnych z LiteFish (%lfish_caught%, %lfish_max_weight_1_name% ...).
+# false = nie rejestruj.
+placeholders-lfish: lfish

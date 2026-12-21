@@ -1,0 +1,148 @@
+# Wygenerowane z LiteFish: configs/categories/water/Jungle.yml (Dżungla)
+# Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
+id: dzungla
+disabled: false
+displayname: <#FFFFFF>Pospolita
+format: <#6DF743>{name}
+item:
+  material: jungle_sapling
+weight: 100
+broadcast:
+  enabled: false
+  only-rods: false
+  range: -1
+catch-type: CATCH
+worth-multiplier: 0.0
+lore-override:
+- '{rarity}'
+- '<gray><st>                            '
+- '{length_lore}'
+- '{fish_lore}'
+- '<gray><st>                            '
+- '{fisherman_lore}'
+requirements:
+  biome:
+  - BAMBOO_JUNGLE
+  - JUNGLE
+  - SPARSE_JUNGLE
+fish:
+  dzunglowa_klejnotka:
+    displayname: Dżunglowa Klejnotka
+    item:
+      material: salmon
+    weight: 11.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.39
+    sort-index: 1
+    lore:
+    - '<white>Cena: <#FF945A>0.39$ <gray>za 1 kg'
+  barwny_dorsz:
+    displayname: Barwny Dorsz
+    item:
+      material: cod
+    weight: 17.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.33
+    sort-index: 2
+    lore:
+    - '<white>Cena: <#FF945A>0.33$ <gray>za 1 kg'
+  egzotyczna_papugoryba:
+    displayname: Egzotyczna Papugoryba
+    item:
+      material: tropical_fish
+    weight: 7.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 0.48
+    sort-index: 3
+    lore:
+    - '<white>Cena: <#FF945A>0.48$ <gray>za 1 kg'
+  rozdymka_deszczowego_lasu:
+    displayname: Rozdymka Deszczowego Lasu
+    item:
+      material: pufferfish
+    weight: 4.0
+    size:
+      minSize: 2.0
+      maxSize: 5.0
+    worth-multiplier: 0.57
+    sort-index: 4
+    lore:
+    - '<white>Cena: <#FF945A>0.57$ <gray>za 1 kg'
+  bujny_losos:
+    displayname: Bujny Łosoś
+    item:
+      material: salmon
+    weight: 8.0
+    size:
+      minSize: 2.0
+      maxSize: 4.0
+    worth-multiplier: 0.43
+    sort-index: 5
+    lore:
+    - '<white>Cena: <#FF945A>0.43$ <gray>za 1 kg'
+  szmaragdowy_szczupak:
+    displayname: Szmaragdowy Szczupak
+    item:
+      material: cod
+    weight: 13.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.37
+    sort-index: 6
+    lore:
+    - '<white>Cena: <#FF945A>0.37$ <gray>za 1 kg'
+  mistyczna_gupika:
+    displayname: Mistyczna Gupika
+    item:
+      material: tropical_fish
+    weight: 22.0
+    size:
+      minSize: 1.0
+      maxSize: 2.0
+    worth-multiplier: 0.29
+    sort-index: 7
+    lore:
+    - '<white>Cena: <#FF945A>0.29$ <gray>za 1 kg'
+  zakleta_rozdymka:
+    displayname: Zaklęta Rozdymka
+    item:
+      material: pufferfish
+    weight: 3.0
+    size:
+      minSize: 3.0
+      maxSize: 6.0
+    worth-multiplier: 0.62
+    sort-index: 8
+    lore:
+    - '<white>Cena: <#FF945A>0.62$ <gray>za 1 kg'
+  dzunglowa_jaguarka:
+    displayname: Dżunglowa Jaguarka
+    item:
+      material: salmon
+    weight: 6.0
+    size:
+      minSize: 3.0
+      maxSize: 5.0
+    worth-multiplier: 0.53
+    sort-index: 9
+    lore:
+    - '<white>Cena: <#FF945A>0.53$ <gray>za 1 kg'
+  eteryczny_dorsz:
+    displayname: Eteryczny Dorsz
+    item:
+      material: cod
+    weight: 9.0
+    size:
+      minSize: 1.0
+      maxSize: 4.0
+    worth-multiplier: 0.41
+    sort-index: 10
+    lore:
+    - '<white>Cena: <#FF945A>0.41$ <gray>za 1 kg'
