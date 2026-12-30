@@ -11,6 +11,7 @@ Od 1.3.0 domyślny tryb to `minigame-mode: litefish` — łowienie działa jak w
 
 - minigra jak hookBar LiteFish: linia 10 kropek w tytule, znacznik odbija się od brzegów,
   trzeba kilka razy zaciąć na czerwonej kropce; pudło zabiera życie (🎣), postęp w podtytule,
+- minigra rusza sama przy braniu (`litefish.start-on-bite: true`, od 1.3.1), w wodzie i w lawie,
 - łowienie w lawie (EvenMoreFish na Folii go nie ma): spławik pływa, „ryba” z cząsteczek podpływa,
   łup 80/15/5 jak w LiteFish (`lava-fishing` w config.yml),
 - poziomy wędkarza (Ranga D … SS), exp za ryby jak w LiteFish (`levels`, `litefish-mapa.yml`),

@@ -15,6 +15,7 @@ import pl.bfscode.perfectfishing.util.Tasks;
 
 import java.util.Map;
 import java.util.concurrent.ThreadLocalRandom;
+import java.util.function.Consumer;
 
 /**
  * Spławik w lawie (jak BobberManager z LiteFish): unosi sie na powierzchni lawy,
@@ -32,6 +33,7 @@ public final class LavaHook {
     private final Range waitSeconds;
     private final int biteTicks;
     private final int fallTimeoutTicks;
+    private final Consumer<LavaHook> onBite;
 
     private volatile State state = State.FALLING;
     private int timer;
@@ -43,7 +45,7 @@ public final class LavaHook {
     private ScheduledTask task;
 
     public LavaHook(Plugin plugin, Map<java.util.UUID, LavaHook> registry, FishHook hook, java.util.UUID playerId,
-                    Range waitSeconds, int biteTicks) {
+                    Range waitSeconds, int biteTicks, Consumer<LavaHook> onBite) {
         this.plugin = plugin;
         this.registry = registry;
         this.hook = hook;
@@ -51,6 +53,7 @@ public final class LavaHook {
         this.waitSeconds = waitSeconds;
         this.biteTicks = Math.max(10, biteTicks);
         this.fallTimeoutTicks = 100;
+        this.onBite = onBite;
     }
 
     public void start() {
@@ -193,5 +196,6 @@ public final class LavaHook {
         dip = 8;
         hook.getWorld().playSound(hook.getLocation(), Sound.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
         hook.getWorld().spawnParticle(Particle.LAVA, hook.getLocation(), 20, 0.1D, 0.1D, 0.1D, 0.001D);
+        onBite.accept(this);
     }
 }

@@ -113,6 +113,9 @@ exploit-logging:
 litefish:
   # Procent bran z minigra (LiteFish: zawsze = 100). Bez minigry ryba wpada od razu.
   chance-percent: 100
+  # true = minigra rusza sama, gdy ryba bierze (tak jak w LiteFish).
+  # false = dopiero gdy gracz zatnie w trakcie brania.
+  start-on-bite: true
   # Po ilu sekundach niedokonczona minigra przepada.
   max-seconds: 30
   # Woda (LiteFish core/minigames/dot_style.yml).

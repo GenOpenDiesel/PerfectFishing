@@ -44,7 +44,7 @@ import java.util.concurrent.ThreadLocalRandom;
 
 /**
  * Lowienie "jak LiteFish" na EvenMoreFish:
- * - woda: przy braniu (CAUGHT_FISH) wstrzymujemy polow i odpalamy minigre; po wygranej
+ * - woda: przy braniu (BITE) od razu odpalamy minigre jak LiteFish (start-on-bite: false = dopiero po zacieciu); po wygranej
  *   wypuszczamy syntetyczny CAUGHT_FISH, ktory EMF zamienia na swoja rybe,
  * - lawa: wlasny spławik (LavaHook) + lup z config.yml (EMF na Folii nie ma lawy),
  * - poziomy wedkarza i statystyki (AnglerData), podsumowanie polowu nad spławikiem.
@@ -68,6 +68,7 @@ public final class LiteFishing implements Listener {
 
     private boolean enabled;
     private double chancePercent;
+    private boolean startOnBite;
     private int maxGameTicks;
     private GameStyle waterStyle;
     private GameStyle lavaStyle;
@@ -113,6 +114,7 @@ public final class LiteFishing implements Listener {
         enabled = "litefish".equalsIgnoreCase(cfg.getString("minigame-mode", "litefish"));
         ConfigurationSection lf = cfg.getConfigurationSection("litefish");
         chancePercent = lf == null ? 100.0D : lf.getDouble("chance-percent", 100.0D);
+        startOnBite = lf == null || lf.getBoolean("start-on-bite", true);
         maxGameTicks = (lf == null ? 30 : Math.max(5, lf.getInt("max-seconds", 30))) * 20;
         waterStyle = GameStyle.load(lf == null ? null : lf.getConfigurationSection("water"), GameStyle.WATER_DEFAULT);
         lavaStyle = GameStyle.load(lf == null ? null : lf.getConfigurationSection("lava"), GameStyle.LAVA_DEFAULT);
@@ -200,13 +202,21 @@ public final class LiteFishing implements Listener {
         LiteGame game = games.get(player.getUniqueId());
 
         if (game != null) {
-            if (state == PlayerFishEvent.State.BITE
-                    || state == PlayerFishEvent.State.FISHING) {
+            if (state == PlayerFishEvent.State.FISHING) {
+                return;
+            }
+            if (!isPlayerReel(state)) {
+                // BITE / LURED / FAILED_ATTEMPT wysyla sam spławik (np. koniec brania), to nie klik gracza.
+                event.setCancelled(true);
                 return;
             }
             if (!event.getHook().equals(game.hook)) {
                 endGame(game);
                 return;
+            }
+            if (!game.lava && state == PlayerFishEvent.State.CAUGHT_FISH && event.getCaught() instanceof Item item) {
+                game.vanillaItem = item.getItemStack().clone();
+                game.vanillaExp = event.getExpToDrop();
             }
             cancel(event);
             handleClick(player, game);
@@ -217,7 +227,9 @@ public final class LiteFishing implements Listener {
             if (plugin.isEmfFishingDisabled(player)) {
                 return;
             }
-            if (ThreadLocalRandom.current().nextDouble() * 100.0D >= chancePercent) {
+            // Przy start-on-bite szansa byla juz losowana przy braniu.
+            if (startOnBite ? chancePercent < 100.0D
+                    : ThreadLocalRandom.current().nextDouble() * 100.0D >= chancePercent) {
                 return;
             }
             ItemStack vanilla = event.getCaught() instanceof Item item ? item.getItemStack().clone() : null;
@@ -246,15 +258,58 @@ public final class LiteFishing implements Listener {
                 return;
             }
             cancel(event);
-            lh.enterGame();
-            LiteGame g = new LiteGame(player.getUniqueId(), event.getHook(), handOf(event), true, lavaStyle, Math.max(1, entry.health));
-            List<ItemStack> loot = new ArrayList<>();
-            loot.add(entry.create());
-            g.lavaLoot = loot;
-            g.lavaExp = entry.exp;
-            g.lavaLootId = entry.id;
-            startGame(player, g);
+            startLavaGame(player, lh, handOf(event), entry);
         }
+    }
+
+    /** Woda: minigra rusza sama przy braniu (jak w LiteFish), bez wczesniejszego zaciecia. */
+    @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
+    public void onBite(PlayerFishEvent event) {
+        if (!enabled || !startOnBite || synthetic.get() || event.getState() != PlayerFishEvent.State.BITE) {
+            return;
+        }
+        Player player = event.getPlayer();
+        if (games.containsKey(player.getUniqueId()) || plugin.isEmfFishingDisabled(player)
+                || ThreadLocalRandom.current().nextDouble() * 100.0D >= chancePercent) {
+            return;
+        }
+        LiteGame g = new LiteGame(player.getUniqueId(), event.getHook(), handOf(event), false, waterStyle,
+                Range.parse(waterStyle.targetScore, 3).randomInt());
+        g.vanillaExp = ThreadLocalRandom.current().nextInt(1, 7);
+        startGame(player, g);
+    }
+
+    /** Lawa: branie z LavaHook (watek spławika). Minigre odpalamy na watku gracza. */
+    private void onLavaBite(LavaHook lh) {
+        Player player = Bukkit.getPlayer(lh.playerId);
+        if (!startOnBite || player == null) {
+            return;
+        }
+        Tasks.entity(plugin, player, () -> {
+            if (!lh.isBiting() || !lh.hook.isValid() || games.containsKey(player.getUniqueId())) {
+                return;
+            }
+            LavaLoot.Entry entry = lavaLoot.roll();
+            if (entry != null) {
+                startLavaGame(player, lh, rodHand(player), entry);
+            }
+        });
+    }
+
+    private void startLavaGame(Player player, LavaHook lh, EquipmentSlot hand, LavaLoot.Entry entry) {
+        lh.enterGame();
+        LiteGame g = new LiteGame(player.getUniqueId(), lh.hook, hand, true, lavaStyle, Math.max(1, entry.health));
+        List<ItemStack> loot = new ArrayList<>();
+        loot.add(entry.create());
+        g.lavaLoot = loot;
+        g.lavaExp = entry.exp;
+        g.lavaLootId = entry.id;
+        startGame(player, g);
+    }
+
+    private static boolean isPlayerReel(PlayerFishEvent.State state) {
+        return state == PlayerFishEvent.State.REEL_IN || state == PlayerFishEvent.State.CAUGHT_FISH
+                || state == PlayerFishEvent.State.IN_GROUND || state == PlayerFishEvent.State.CAUGHT_ENTITY;
     }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
@@ -271,7 +326,7 @@ public final class LiteFishing implements Listener {
             return;
         }
         FishHook hook = event.getHook();
-        new LavaHook(plugin, lavaHooks, hook, player.getUniqueId(), lavaWait, lavaBiteTicks).start();
+        new LavaHook(plugin, lavaHooks, hook, player.getUniqueId(), lavaWait, lavaBiteTicks, this::onLavaBite).start();
     }
 
     /** Statystyki i poziomy: kazdy udany polow ryby EMF (takze nasz syntetyczny). */
@@ -314,7 +369,11 @@ public final class LiteFishing implements Listener {
         if (hand != null) {
             return hand;
         }
-        return event.getPlayer().getInventory().getItemInMainHand().getType() == org.bukkit.Material.FISHING_ROD
+        return rodHand(event.getPlayer());
+    }
+
+    private static EquipmentSlot rodHand(Player player) {
+        return player.getInventory().getItemInMainHand().getType() == org.bukkit.Material.FISHING_ROD
                 ? EquipmentSlot.HAND : EquipmentSlot.OFF_HAND;
     }
 
