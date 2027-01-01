@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: umiarkowany
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#5ED63A>Klimat Umiarkowany
 format: <#5ED63A>{name}
 item:
   material: grass_block
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

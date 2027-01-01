@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: ocean
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#37BBF6>Ocean
 format: <#37BBF6>{name}
 item:
   material: seagrass
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

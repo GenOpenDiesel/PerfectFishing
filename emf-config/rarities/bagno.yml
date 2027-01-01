@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: bagno
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#5FA04A>Bagno
 format: <#1C4011>{name}
 item:
   material: muddy_mangrove_roots
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: dzungla
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#6DF743>Dżungla
 format: <#6DF743>{name}
 item:
   material: jungle_sapling
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

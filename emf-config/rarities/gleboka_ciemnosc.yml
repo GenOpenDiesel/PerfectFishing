@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: gleboka_ciemnosc
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#8A6CFF>Głęboka Ciemność
 format: <#3712A8>{name}
 item:
   material: sculk
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

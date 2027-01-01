@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: grzyby
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#7F82BB>Grzybowe Pola
 format: <#7F82BB>{name}
 item:
   material: mycelium
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

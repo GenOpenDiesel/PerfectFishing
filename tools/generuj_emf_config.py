@@ -19,6 +19,10 @@ import yaml
 PL = str.maketrans({'ą':'a','ć':'c','ę':'e','ł':'l','ń':'n','ó':'o','ś':'s','ź':'z','ż':'z',
                     'Ą':'A','Ć':'C','Ę':'E','Ł':'L','Ń':'N','Ó':'O','Ś':'S','Ź':'Z','Ż':'Z'})
 
+# kolory za ciemne na tle opisu przedmiotu
+JASNE = {'bagno': '#5FA04A', 'gleboka_ciemnosc': '#8A6CFF'}
+
+
 def slug(s):
     s = s.translate(PL)
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
@@ -132,14 +136,15 @@ def main():
         rar = {
             'id': rid,
             'disabled': False,
-            'displayname': '<#FFFFFF>Pospolita',
+            # kategoria = lowisko (w /katalog); "Pospolita" zostaje w opisie zlowionej ryby
+            'displayname': '<%s>%s' % (JASNE.get(rid, kolor), strip_codes(icon.get('display_name'))),
             'format': '<%s>{name}' % kolor,
             'item': {'material': (icon.get('material') or 'COD').lower()},
             'weight': 100,
             'broadcast': {'enabled': False, 'only-rods': False, 'range': -1},
             'catch-type': 'CATCH',
             'worth-multiplier': 0.0,
-            'lore-override': lore_override(),
+            'lore-override': ['<#FFFFFF>Pospolita' if l == '{rarity}' else l for l in lore_override()],
             'requirements': {'biome': biomes},
             'fish': fish,
         }

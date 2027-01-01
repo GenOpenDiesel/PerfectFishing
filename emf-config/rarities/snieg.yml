@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: snieg
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#9FFCFD>Śnieg
 format: <#9FFCFD>{name}
 item:
   material: powder_snow_bucket
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'

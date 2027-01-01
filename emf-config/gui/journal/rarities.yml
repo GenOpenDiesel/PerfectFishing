@@ -53,12 +53,12 @@ next-page:
     material: paper
     displayname: <aqua>Następna strona
     lore:
-      - <yellow>Go to the next page
+      - <yellow>Przejdź do następnej strony
   fallback-item:
     material: barrier
     displayname: <aqua>Następna strona
     lore:
-      - <yellow>You are on the last page
+      - <yellow>Jesteś na ostatniej stronie
   character: n
   page-action: next
 
@@ -67,12 +67,12 @@ last-page:
     material: arrow
     displayname: <aqua>Ostatnia strona
     lore:
-      - <yellow>Go to the last page
+      - <yellow>Przejdź na ostatnią stronę
   fallback-item:
     material: barrier
     displayname: <aqua>Ostatnia strona
     lore:
-      - <yellow>You are on the last page
+      - <yellow>Jesteś na ostatniej stronie
   character: l
   page-action: last
 
@@ -81,12 +81,12 @@ previous-page:
     material: paper
     displayname: <aqua>Poprzednia strona
     lore:
-      - <yellow>Go to the previous page
+      - <yellow>Wróć do poprzedniej strony
   fallback-item:
     material: barrier
     displayname: <aqua>Poprzednia strona
     lore:
-      - <yellow>You are on the first page
+      - <yellow>Jesteś na pierwszej stronie
   character: p
   page-action: previous
 
@@ -95,12 +95,12 @@ first-page:
     material: arrow
     displayname: <aqua>Pierwsza strona
     lore:
-      - <yellow>Go to the first page
+      - <yellow>Przejdź na pierwszą stronę
   fallback-item:
     material: barrier
     displayname: <aqua>Pierwsza strona
     lore:
-      - <yellow>You are on the first page
+      - <yellow>Jesteś na pierwszej stronie
   character: f
   page-action: first
 

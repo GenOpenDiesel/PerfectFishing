@@ -20,7 +20,7 @@ hide-undiscovered-fish: false
 
 # The message to display when a fish has no data.
 # This does not support formatting.
-unknown-message: "Unknown"
+unknown-message: "jeszcze nikt"
 
 # How undiscovered fish should look
 undiscovered-fish:
@@ -41,9 +41,9 @@ fish-item:
       - '<white>Złowiono: {times-caught}x'
       - '<white>Najcięższa: {largest-size}kg'
       - '<white>Najlżejsza: {smallest-size}kg'
-      - '<white>Odkryto: {discover-date}'
+      - '<white>Twoje pierwsze złowienie: {discover-date}'
       - ''
-      - '<white>Odkrył: {discoverer}'
+      - '<white>Pierwszy na serwerze: {discoverer}'
       - '<white>Rekord serwera: {server-largest}kg'
       - '<white>Najlżejsza na serwerze: {server-smallest}kg'
       - '<white>Na serwerze: {server-caught}x'
@@ -55,9 +55,9 @@ rarity-item:
 info:
   item:
     material: book
-    displayname: <red>Information
+    displayname: <red>Informacja
     lore:
-      - <yellow>This page shows all the {rarity} fish you have caught.
+      - <yellow>Ryby z kategorii: {rarity}
   character: a
 
 exit:
@@ -76,12 +76,12 @@ next-page:
     material: paper
     displayname: <aqua>Następna strona
     lore:
-      - <yellow>Go to the next page
+      - <yellow>Przejdź do następnej strony
   fallback-item:
     material: barrier
     displayname: <aqua>Następna strona
     lore:
-      - <yellow>You are on the last page
+      - <yellow>Jesteś na ostatniej stronie
   character: n
   page-action: next
 
@@ -90,12 +90,12 @@ last-page:
     material: arrow
     displayname: <aqua>Ostatnia strona
     lore:
-      - <yellow>Go to the last page
+      - <yellow>Przejdź na ostatnią stronę
   fallback-item:
     material: barrier
     displayname: <aqua>Ostatnia strona
     lore:
-      - <yellow>You are on the last page
+      - <yellow>Jesteś na ostatniej stronie
   character: l
   page-action: last
 
@@ -104,12 +104,12 @@ previous-page:
     material: paper
     displayname: <aqua>Poprzednia strona
     lore:
-      - <yellow>Go to the previous page
+      - <yellow>Wróć do poprzedniej strony
   fallback-item:
     material: barrier
     displayname: <aqua>Poprzednia strona
     lore:
-      - <yellow>You are on the first page
+      - <yellow>Jesteś na pierwszej stronie
   character: p
   page-action: previous
 
@@ -118,12 +118,12 @@ first-page:
     material: arrow
     displayname: <aqua>Pierwsza strona
     lore:
-      - <yellow>Go to the first page
+      - <yellow>Przejdź na pierwszą stronę
   fallback-item:
     material: barrier
     displayname: <aqua>Pierwsza strona
     lore:
-      - <yellow>You are on the first page
+      - <yellow>Jesteś na pierwszej stronie
   character: f
   page-action: first
 

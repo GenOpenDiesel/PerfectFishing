@@ -2,7 +2,7 @@
 # Waga LiteFish (kg) = length EMF; cena za kg = worth-multiplier ryby.
 id: jaskinie
 disabled: false
-displayname: <#FFFFFF>Pospolita
+displayname: <#96DE23>Jaskinie
 format: <#96DE23>{name}
 item:
   material: moss_block
@@ -14,7 +14,7 @@ broadcast:
 catch-type: CATCH
 worth-multiplier: 0.0
 lore-override:
-- '{rarity}'
+- '<#FFFFFF>Pospolita'
 - '<gray><st>                            '
 - '{length_lore}'
 - '{fish_lore}'
